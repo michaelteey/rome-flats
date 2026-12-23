@@ -1,0 +1,2728 @@
+{
+"updated": "2026-12-23T16:19:50Z",
+"started": "2026-12-23T16:20:09Z",
+"reads": {
+"Casa.it": "2026-12-23T16:19:50Z",
+"Gabetti": "2026-12-23T16:14:46Z",
+"Immobiliare.it": "2026-12-23T16:19:50Z",
+"RE/MAX": "2026-12-23T16:13:29Z",
+"Subito": "2026-12-23T16:13:26Z",
+"Tecnocasa": "2026-12-23T16:14:25Z"
+},
+"flats": [
+{
+"id": "i121579716",
+"price": 345000,
+"rooms": 3,
+"beds": 1,
+"baths": 1,
+"sqm": 98,
+"floor": 0,
+"level": "ground",
+"floorRaw": "piano rialzato",
+"lift": true,
+"street": "Via Nicastro",
+"zone": "Villa Fiorelli",
+"lat": 41.8829,
+"lon": 12.5194,
+"walk": 8,
+"side": true,
+"agency": "Aurelia Immobiliare S.N.C.",
+"agencies": 1,
+"desc": "TRILOCALE A SAN GIOVANNI",
+"photos": [
+"https://pwm.im-cdn.it/image/1743658516/l-c.jpg",
+"https://pwm.im-cdn.it/image/1738458454/l-c.jpg",
+"https://pwm.im-cdn.it/image/1738458308/l-c.jpg",
+"https://pwm.im-cdn.it/image/1738458324/l-c.jpg",
+"https://pwm.im-cdn.it/image/1738458354/l-c.jpg",
+"https://pwm.im-cdn.it/image/1738458374/l-c.jpg",
+"https://pwm.im-cdn.it/image/1738458400/l-c.jpg",
+"https://pwm.im-cdn.it/image/1738458424/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/121579716/"
+}
+],
+"notes": [
+"oneBed"
+],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+345000
+]
+]
+},
+{
+"id": "i123256787",
+"price": 340000,
+"rooms": 3,
+"beds": 2,
+"baths": 2,
+"sqm": 103,
+"floor": 1,
+"level": "upper",
+"floorRaw": "1",
+"lift": true,
+"street": "Via Fabio Numerio",
+"zone": "Furio Camillo",
+"lat": 41.8779,
+"lon": 12.5227,
+"walk": 5,
+"side": false,
+"agency": "Affiliato Tecnocasa: STUDIO APPIO ALBERONE SRL",
+"agencies": 1,
+"desc": "",
+"photos": [
+"https://pwm.im-cdn.it/image/1948616636/l-c.jpg",
+"https://pwm.im-cdn.it/image/1784258823/l-c.jpg",
+"https://pwm.im-cdn.it/image/1784258779/l-c.jpg",
+"https://pwm.im-cdn.it/image/1784258805/l-c.jpg",
+"https://pwm.im-cdn.it/image/1784259253/l-c.jpg",
+"https://pwm.im-cdn.it/image/1784258861/l-c.jpg",
+"https://pwm.im-cdn.it/image/1784258869/l-c.jpg",
+"https://pwm.im-cdn.it/image/1784258889/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/123256787/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+340000
+]
+]
+},
+{
+"id": "i125269309",
+"price": 305000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 78,
+"floor": 0,
+"level": "ground",
+"floorRaw": "piano rialzato",
+"lift": true,
+"street": "Via Camilla",
+"zone": "Furio Camillo",
+"lat": 41.8749,
+"lon": 12.525,
+"walk": 10,
+"side": false,
+"agency": "Zarzana Antonella Immobiliare",
+"agencies": 1,
+"desc": "",
+"photos": [
+"https://pwm.im-cdn.it/image/1833085451/l-c.jpg",
+"https://pwm.im-cdn.it/image/1833083201/l-c.jpg",
+"https://pwm.im-cdn.it/image/1833083219/l-c.jpg",
+"https://pwm.im-cdn.it/image/1833083241/l-c.jpg",
+"https://pwm.im-cdn.it/image/1833083263/l-c.jpg",
+"https://pwm.im-cdn.it/image/1833083273/l-c.jpg",
+"https://pwm.im-cdn.it/image/1833085559/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/125269309/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+305000
+]
+]
+},
+{
+"id": "i126352707",
+"price": 340000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 100,
+"floor": 2,
+"level": "upper",
+"floorRaw": "2",
+"lift": true,
+"street": "Via Tuscolana",
+"zone": "Furio Camillo",
+"lat": 41.8755,
+"lon": 12.5274,
+"walk": 9,
+"side": false,
+"agency": "Ala Immobiliare",
+"agencies": 1,
+"desc": "TRILOCALE – FURIO CAMILLO VIA TUSCOLANA",
+"photos": [
+"https://pwm.im-cdn.it/image/1859218221/l-c.jpg",
+"https://pwm.im-cdn.it/image/1859218205/l-c.jpg",
+"https://pwm.im-cdn.it/image/1859218131/l-c.jpg",
+"https://pwm.im-cdn.it/image/1859218883/l-c.jpg",
+"https://pwm.im-cdn.it/image/1859218101/l-c.jpg",
+"https://pwm.im-cdn.it/image/1859218119/l-c.jpg",
+"https://pwm.im-cdn.it/image/1859218125/l-c.jpg",
+"https://pwm.im-cdn.it/image/1859218113/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/126352707/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+340000
+]
+]
+},
+{
+"id": "i127037365",
+"price": 335000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 68,
+"floor": 8,
+"level": "upper",
+"floorRaw": "8",
+"lift": true,
+"street": "Via Rocca Priora",
+"zone": "Colli Albani",
+"lat": 41.8704,
+"lon": 12.5312,
+"walk": 20,
+"side": false,
+"agency": "Affiliato Tecnorete: STUDIO S.M. AUSILIATRICE SRL",
+"agencies": 1,
+"desc": "VA ROCCA PRIORA - TRILOCALE COMPLETAMENTE RISTRUTTURATO",
+"photos": [
+"https://pwm.im-cdn.it/image/1912763384/l-c.jpg",
+"https://pwm.im-cdn.it/image/1908513844/l-c.jpg",
+"https://pwm.im-cdn.it/image/1908513202/l-c.jpg",
+"https://pwm.im-cdn.it/image/1908514040/l-c.jpg",
+"https://pwm.im-cdn.it/image/1874966913/l-c.jpg",
+"https://pwm.im-cdn.it/image/1908522640/l-c.jpg",
+"https://pwm.im-cdn.it/image/1897840010/l-c.jpg",
+"https://pwm.im-cdn.it/image/1908511266/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/127037365/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+335000
+]
+]
+},
+{
+"id": "i127528640",
+"price": 329000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 70,
+"floor": 0,
+"level": "ground",
+"floorRaw": "da seminterrato a piano terra",
+"lift": true,
+"street": "Piazza di Villa Fiorelli",
+"zone": "Villa Fiorelli",
+"lat": 41.8853302,
+"lon": 12.52248001,
+"walk": 10,
+"side": true,
+"agency": "",
+"agencies": 1,
+"desc": "",
+"photos": [
+"https://pwm.im-cdn.it/image/1886624678/l-c.jpg",
+"https://pwm.im-cdn.it/image/1886623472/l-c.jpg",
+"https://pwm.im-cdn.it/image/1886623520/l-c.jpg",
+"https://pwm.im-cdn.it/image/1886623308/l-c.jpg",
+"https://pwm.im-cdn.it/image/1886623240/l-c.jpg",
+"https://pwm.im-cdn.it/image/1886623552/l-c.jpg",
+"https://pwm.im-cdn.it/image/1886623676/l-c.jpg",
+"https://pwm.im-cdn.it/image/1886625580/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/127528640/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+329000
+]
+]
+},
+{
+"id": "i128788588",
+"price": 379000,
+"rooms": 3,
+"beds": 2,
+"baths": 2,
+"sqm": 80,
+"floor": 0,
+"level": "ground",
+"floorRaw": "piano terra",
+"lift": null,
+"street": "Via Giuseppe Mantellini 13",
+"zone": "Appio Latino",
+"lat": 41.87339,
+"lon": 12.515106,
+"walk": 17,
+"side": false,
+"agency": "Topcasa Immobiliare srl",
+"agencies": 2,
+"desc": "In contesto riservato di villino, a pochi passi dalla Stazione dei Carabinieri, proponiamo in vendita un piccolo compendio immobiliare unico nel suo genere, composto da due unità indipendenti con acce",
+"photos": [
+"https://pwm.im-cdn.it/image/1917385048/l-c.jpg",
+"https://pwm.im-cdn.it/image/1917385002/l-c.jpg",
+"https://pwm.im-cdn.it/image/1917384944/l-c.jpg",
+"https://pwm.im-cdn.it/image/1917384970/l-c.jpg",
+"https://pwm.im-cdn.it/image/1917384682/l-c.jpg",
+"https://pwm.im-cdn.it/image/1917384854/l-c.jpg",
+"https://pwm.im-cdn.it/image/1917384644/l-c.jpg",
+"https://pwm.im-cdn.it/image/1917384912/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/128788588/"
+},
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/54155352/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+379000
+]
+]
+},
+{
+"id": "i128821994",
+"price": 359000,
+"rooms": 3,
+"beds": 2,
+"baths": 2,
+"sqm": 87,
+"floor": 1,
+"level": "upper",
+"floorRaw": "1",
+"lift": true,
+"street": "Via Assisi",
+"zone": "Furio Camillo",
+"lat": 41.8784,
+"lon": 12.5246,
+"walk": 4,
+"side": false,
+"agency": "SIA SRLS",
+"agencies": 1,
+"desc": "Appartamento in Via Assisi",
+"photos": [
+"https://pwm.im-cdn.it/image/2063261701/l-c.jpg",
+"https://pwm.im-cdn.it/image/2060531281/l-c.jpg",
+"https://pwm.im-cdn.it/image/2060531733/l-c.jpg",
+"https://pwm.im-cdn.it/image/2049201319/l-c.jpg",
+"https://pwm.im-cdn.it/image/2060962103/l-c.jpg",
+"https://pwm.im-cdn.it/image/2060532061/l-c.jpg",
+"https://pwm.im-cdn.it/image/2060532325/l-c.jpg",
+"https://pwm.im-cdn.it/image/2063261779/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/128821994/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+359000
+]
+]
+},
+{
+"id": "i129120634",
+"price": 300000,
+"rooms": 3,
+"beds": 3,
+"baths": 3,
+"sqm": 67,
+"floor": 9,
+"level": "upper",
+"floorRaw": "9",
+"lift": true,
+"street": "Largo Orazi e Curiazi",
+"zone": "Furio Camillo",
+"lat": 41.8727,
+"lon": 12.5294,
+"walk": 14,
+"side": false,
+"agency": "Roma Re Immobiliare",
+"agencies": 1,
+"desc": "Appartamento in vendita Colli Albani",
+"photos": [
+"https://pwm.im-cdn.it/image/2060774277/l-c.jpg",
+"https://pwm.im-cdn.it/image/1925379810/l-c.jpg",
+"https://pwm.im-cdn.it/image/1925379786/l-c.jpg",
+"https://pwm.im-cdn.it/image/1925380000/l-c.jpg",
+"https://pwm.im-cdn.it/image/1925379698/l-c.jpg",
+"https://pwm.im-cdn.it/image/1925380272/l-c.jpg",
+"https://pwm.im-cdn.it/image/1925379936/l-c.jpg",
+"https://pwm.im-cdn.it/image/1925380022/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/129120634/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+300000
+]
+]
+},
+{
+"id": "i129180222",
+"price": 380000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 100,
+"floor": 4,
+"level": "upper",
+"floorRaw": "4",
+"lift": true,
+"street": "Via Appia Nuova 243",
+"zone": "Re di Roma",
+"lat": 41.879079,
+"lon": 12.517796,
+"walk": 9,
+"side": true,
+"agency": "STUDIO APPIO LATINO Immobiliare dal 1998",
+"agencies": 1,
+"desc": "Via Appia Nuova, Tra piazza dei Re di Roma e Ponte Lungo, si propone in vendita un appartamento sito al 4°piano con ascensore di un palazzo d'epoca appena ristrutturato, cosi composto: Ingresso, soggiorno, due camere da letto, cuc",
+"photos": [
+"https://pwm.im-cdn.it/image/1926782430/l-c.jpg",
+"https://pwm.im-cdn.it/image/1926782534/l-c.jpg",
+"https://pwm.im-cdn.it/image/1926782794/l-c.jpg",
+"https://pwm.im-cdn.it/image/1926784176/l-c.jpg",
+"https://pwm.im-cdn.it/image/1926783056/l-c.jpg",
+"https://pwm.im-cdn.it/image/1926783118/l-c.jpg",
+"https://pwm.im-cdn.it/image/1926783208/l-c.jpg",
+"https://pwm.im-cdn.it/image/1926783336/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/129180222/"
+},
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/54012667/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+380000
+]
+]
+},
+{
+"id": "i129198906",
+"price": 355000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 74,
+"floor": 4,
+"level": "upper",
+"floorRaw": "4",
+"lift": true,
+"street": "Via Gela",
+"zone": "Re di Roma",
+"lat": 41.8792,
+"lon": 12.5211,
+"walk": 4,
+"side": true,
+"agency": "Affiliato Tecnorete: STUDIO IMMOBILIARE VILLA LAIS SRL",
+"agencies": 1,
+"desc": "",
+"photos": [
+"https://pwm.im-cdn.it/image/1927229654/l-c.jpg",
+"https://pwm.im-cdn.it/image/1927230342/l-c.jpg",
+"https://pwm.im-cdn.it/image/1927230348/l-c.jpg",
+"https://pwm.im-cdn.it/image/1927230350/l-c.jpg",
+"https://pwm.im-cdn.it/image/1927230358/l-c.jpg",
+"https://pwm.im-cdn.it/image/1927230360/l-c.jpg",
+"https://pwm.im-cdn.it/image/1927230368/l-c.jpg",
+"https://pwm.im-cdn.it/image/1927230376/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/129198906/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+355000
+]
+]
+},
+{
+"id": "i129732674",
+"price": 350000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 88,
+"floor": 1,
+"level": "upper",
+"floorRaw": "1",
+"lift": true,
+"street": "Viale Furio Camillo",
+"zone": "Furio Camillo",
+"lat": 41.8752,
+"lon": 12.5239,
+"walk": 9,
+"side": false,
+"agency": "Studio Le B 45 di Barbara Ragno",
+"agencies": 1,
+"desc": "FURIO CAMILLO APPARTAMENTO MQ 88",
+"photos": [
+"https://pwm.im-cdn.it/image/1940410954/l-c.jpg",
+"https://pwm.im-cdn.it/image/1940410932/l-c.jpg",
+"https://pwm.im-cdn.it/image/1940410938/l-c.jpg",
+"https://pwm.im-cdn.it/image/1940410928/l-c.jpg",
+"https://pwm.im-cdn.it/image/1940410902/l-c.jpg",
+"https://pwm.im-cdn.it/image/1940410894/l-c.jpg",
+"https://pwm.im-cdn.it/image/1940410914/l-c.jpg",
+"https://pwm.im-cdn.it/image/1940410920/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/129732674/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+350000
+]
+]
+},
+{
+"id": "i129971592",
+"price": 179000,
+"rooms": 3,
+"beds": 1,
+"baths": 1,
+"sqm": 59,
+"floor": 0,
+"level": "ground",
+"floorRaw": "seminterrato",
+"lift": true,
+"street": "Via Rimini",
+"zone": "Re di Roma",
+"lat": 41.884,
+"lon": 12.5118,
+"walk": 16,
+"side": true,
+"agency": "Affiliato Tecnocasa: STUDIO SAN GIOVANNI RE DI ROMA SRL",
+"agencies": 1,
+"desc": "",
+"photos": [
+"https://pwm.im-cdn.it/image/1966964914/l-c.jpg",
+"https://pwm.im-cdn.it/image/1946360166/l-c.jpg",
+"https://pwm.im-cdn.it/image/1946360062/l-c.jpg",
+"https://pwm.im-cdn.it/image/1947733214/l-c.jpg",
+"https://pwm.im-cdn.it/image/1947810152/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/129971592/"
+}
+],
+"notes": [
+"oneBed"
+],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+179000
+]
+]
+},
+{
+"id": "i130022508",
+"price": 350000,
+"rooms": 3,
+"beds": 3,
+"baths": 1,
+"sqm": 91,
+"floor": 4,
+"level": "upper",
+"floorRaw": "4",
+"lift": true,
+"street": "Via delle Cave",
+"zone": "Colli Albani",
+"lat": 41.8716,
+"lon": 12.5305,
+"walk": 17,
+"side": false,
+"agency": "Remax Place",
+"agencies": 2,
+"desc": "Appartamento in vendita a Roma, Colli Albani: 3 locali, 90 m², 1 bagno. Contatta REMAX Place - Roma Via Garigliano su REMAX.",
+"photos": [
+"https://doc9yh1c57ux2.cloudfront.net/properties/1082930/91a198850621.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/640x0/properties/1082930/91a198850621.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/750x0/properties/1082930/91a198850621.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/828x0/properties/1082930/91a198850621.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/1080x0/properties/1082930/91a198850621.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/1200x0/properties/1082930/91a198850621.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/1920x0/properties/1082930/91a198850621.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/2048x0/properties/1082930/91a198850621.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/384x0/properties/1082930/91a198850621.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/properties/1082930/79d133078b0a.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/properties/1082930/64082e4a7c94.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/properties/1082930/7e449fc79c0e.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/130022508/"
+},
+{
+"site": "RE/MAX",
+"url": "https://place.remax.it/vendita-appartamento/roma/appio-latino-colli-albani-22691016-90"
+}
+],
+"notes": [
+"renovate"
+],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+350000
+]
+]
+},
+{
+"id": "i130046482",
+"price": 320000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 80,
+"floor": 5,
+"level": "upper",
+"floorRaw": "5",
+"lift": true,
+"street": "Via Portogruaro 3",
+"zone": "Villa Fiorelli",
+"lat": 41.8808487,
+"lon": 12.5229462,
+"walk": 2,
+"side": true,
+"agency": "Gabetti Franchising Roma Esquilino",
+"agencies": 4,
+"desc": "Appartamento Roma [Cod. rif 3325759VRG]. VILLA FIORELLI ,Via Portogruaro, USO INVESTIMENTO, proponiamo in vendita un appartamento silenzioso posto al 5° piano con ascensore. La proprietà si estende su una superficie di 80mq circa ed è composta da ingresso, soggiorno, 2 camere, cucina abitabile, bagno, due comodi ripostigli. L'ubicazione strategica garantisce ottimi collegamenti con tutti i quartieri della città grazie alla presenza nelle vicinanze di numerosi mezzi di trasporto pubblico bus, la stazione ferroviaria fermata \"Tuscolana\" e a pochi minuti a piedi la metro \"A\" fermata \"Ponte Lungo\". La zona è ben fornita anche di negozi, supermercati, farmacie, banche, bar, ristoranti e da scuole di ogni ordine e grado, garantendo tutto ciò che serve per una vita quotidiana e pratica. L'immobile è attualmente locato con scadenza contratto marzo 2028.",
+"photos": [
+"https://api.gabettigroup.com/images-web/immobili/2/2136/3325759/5f8b7777-10ca-4b08-b825-15305ff5e3d0_w.webp",
+"https://api.gabettigroup.com/images-web/immobili/2/2136/3325759/3ebaa45e-19dd-49cf-a8d7-24cc27cbed2f_w.webp",
+"https://api.gabettigroup.com/images-web/immobili/2/2136/3325759/a4c3aa70-3140-45a6-99fb-39df114db30a_w.webp",
+"https://api.gabettigroup.com/images-web/immobili/2/2136/3325759/ba45fb24-b5e5-42b6-b4e4-be59d6d4db0e_w.webp",
+"https://api.gabettigroup.com/images-web/immobili/2/2136/3325759/568bc6b1-21a4-4eb2-be79-ed307099e9a1_w.webp",
+"https://api.gabettigroup.com/images-web/immobili/2/2136/3325759/40e77520-5239-4efc-b38f-fa39de60e227_w.webp",
+"https://api.gabettigroup.com/images-web/immobili/2/2136/3325759/9246a5d9-5d07-42b4-b8af-e581984b5930_w.webp",
+"https://api.gabettigroup.com/images-web/immobili/2/2136/3325759/fade31d0-6c87-4df9-add1-5da74b8e818f_w.webp",
+"https://api.gabettigroup.com/images-web/immobili/2/2136/3325759/7a9246e5-12a0-4a42-8cb0-88aa7f7370b9_w.webp",
+"https://api.gabettigroup.com/images-web/immobili/2/2136/3325759/d200d232-9827-4bbf-b70f-50e39f5f7db4_w.webp",
+"https://api.gabettigroup.com/images-web/immobili/2/2136/3325759/5c180d3f-e740-4625-a153-ec6a57b642a0_w.webp",
+"https://api.gabettigroup.com/images-web/immobili/2/2136/3325759/3454cc24-1194-4967-b742-4ea29b8c10b2_w.webp"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/130046482/"
+},
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/54242549/"
+},
+{
+"site": "Gabetti",
+"url": "https://www.gabetti.it/vendita/roma/appartamento/3325759"
+},
+{
+"site": "Subito",
+"url": "https://www.subito.it/appartamenti/appartamento-roma-cod-rif-3325759vrg-roma-651927882.htm"
+}
+],
+"notes": [
+"occupied",
+"investment"
+],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+320000
+]
+]
+},
+{
+"id": "i130623610",
+"price": 345000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 68,
+"floor": 6,
+"level": "upper",
+"floorRaw": "6",
+"lift": true,
+"street": "Via Tuscolana",
+"zone": "Furio Camillo",
+"lat": 41.8751,
+"lon": 12.528,
+"walk": 10,
+"side": false,
+"agency": "Affiliato Tecnocasa: STUDIO APPIO ALBERONE SRL",
+"agencies": 1,
+"desc": "",
+"photos": [
+"https://pwm.im-cdn.it/image/2000498824/l-c.jpg",
+"https://pwm.im-cdn.it/image/1962196826/l-c.jpg",
+"https://pwm.im-cdn.it/image/1962196782/l-c.jpg",
+"https://pwm.im-cdn.it/image/1962196790/l-c.jpg",
+"https://pwm.im-cdn.it/image/1962196786/l-c.jpg",
+"https://pwm.im-cdn.it/image/1962196794/l-c.jpg",
+"https://pwm.im-cdn.it/image/1962196798/l-c.jpg",
+"https://pwm.im-cdn.it/image/1962196802/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/130623610/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+345000
+]
+]
+},
+{
+"id": "i130810066",
+"price": 290000,
+"rooms": 3,
+"beds": 2,
+"baths": 2,
+"sqm": 75,
+"floor": 0,
+"level": "ground",
+"floorRaw": "piano terra",
+"lift": null,
+"street": "Via del Mandrione",
+"zone": "Furio Camillo",
+"lat": 41.8817,
+"lon": 12.5322,
+"walk": 15,
+"side": false,
+"agency": "Toscano SpA - Agenzia di Roma Appio Latino",
+"agencies": 2,
+"desc": "In Via del Mandrione, in un quadrante di Roma sempre più interessante e oggetto di crescente attenzione immobiliare, proponiamo in vendita una rara opportunità: casa indipendente di circa 75 mq con giardino privato, una caratteris",
+"photos": [
+"https://pwm.im-cdn.it/image/2034919750/l-c.jpg",
+"https://pwm.im-cdn.it/image/2034919786/l-c.jpg",
+"https://pwm.im-cdn.it/image/2034919806/l-c.jpg",
+"https://pwm.im-cdn.it/image/2034919824/l-c.jpg",
+"https://pwm.im-cdn.it/image/2034919840/l-c.jpg",
+"https://pwm.im-cdn.it/image/2034919856/l-c.jpg",
+"https://pwm.im-cdn.it/image/2034919876/l-c.jpg",
+"https://pwm.im-cdn.it/image/2034919892/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/130810066/"
+},
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/55047850/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+290000
+]
+]
+},
+{
+"id": "i130962384",
+"price": 349000,
+"rooms": 3,
+"beds": 2,
+"baths": 2,
+"sqm": 100,
+"floor": 0,
+"level": "ground",
+"floorRaw": "seminterrato",
+"lift": true,
+"street": "Via Paolo Paruta 3",
+"zone": "Appio Latino",
+"lat": 41.875481,
+"lon": 12.51926,
+"walk": 11,
+"side": false,
+"agency": "RE/MAX Blu2",
+"agencies": 3,
+"desc": "APPIO LATINO ELEGANTE TRILOCALE RISTRUTTURATO CON AFFACCIO SUL VERDE Via Paolo Paruta | 100 mq | 2 Camere | 2 Bagni | Libero subito Nel cuore dell'Appio Latino, a pochi passi dalla Metro A Ponte Lungo",
+"photos": [
+"https://doc9yh1c57ux2.cloudfront.net/properties/1061060/5a417da61412.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/640x0/properties/1061060/5a417da61412.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/750x0/properties/1061060/5a417da61412.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/828x0/properties/1061060/5a417da61412.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/1080x0/properties/1061060/5a417da61412.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/1200x0/properties/1061060/5a417da61412.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/1920x0/properties/1061060/5a417da61412.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/2048x0/properties/1061060/5a417da61412.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/384x0/properties/1061060/5a417da61412.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/properties/1061060/ec55bdefbff3.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/properties/1061060/5589e45ff310.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/properties/1061060/1e71721e1578.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/130962384/"
+},
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/54404851/"
+},
+{
+"site": "RE/MAX",
+"url": "https://blu.remax.it/vendita-appartamento/roma/appio-latino-colli-albani-40121007-124"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+349000
+]
+]
+},
+{
+"id": "i131862298",
+"price": 370000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 74,
+"floor": 5,
+"level": "upper",
+"floorRaw": "5",
+"lift": true,
+"street": "Viale Furio Camillo",
+"zone": "Furio Camillo",
+"lat": 41.8757,
+"lon": 12.5246,
+"walk": 8,
+"side": false,
+"agency": "Immobiliare Acqua Bullicante srls",
+"agencies": 1,
+"desc": "Trilocale Furio Camillo",
+"photos": [
+"https://pwm.im-cdn.it/image/1991336320/l-c.jpg",
+"https://pwm.im-cdn.it/image/1991334596/l-c.jpg",
+"https://pwm.im-cdn.it/image/1991334620/l-c.jpg",
+"https://pwm.im-cdn.it/image/1991334638/l-c.jpg",
+"https://pwm.im-cdn.it/image/1991334662/l-c.jpg",
+"https://pwm.im-cdn.it/image/1991334666/l-c.jpg",
+"https://pwm.im-cdn.it/image/1991334744/l-c.jpg",
+"https://pwm.im-cdn.it/image/1991334236/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/131862298/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+370000
+]
+]
+},
+{
+"id": "i132113194",
+"price": 240000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 85,
+"floor": 0,
+"level": "ground",
+"floorRaw": "seminterrato",
+"lift": true,
+"street": "Via Caltagirone",
+"zone": "San Giovanni",
+"lat": 41.8875,
+"lon": 12.5185,
+"walk": 16,
+"side": true,
+"agency": "LR Immobiliare Srl",
+"agencies": 2,
+"desc": "VIA CALTAGIRONE - SAN GIOVANNI - Nel cuore del quartiere San Giovanni, proponiamo in vendita un interessante appartamento di circa 85 mq, situato al piano seminterrato di uno stabile in ottime condizi",
+"photos": [
+"https://pwm.im-cdn.it/image/1996930914/l-c.jpg",
+"https://pwm.im-cdn.it/image/1996931114/l-c.jpg",
+"https://pwm.im-cdn.it/image/1996931268/l-c.jpg",
+"https://pwm.im-cdn.it/image/1996931434/l-c.jpg",
+"https://pwm.im-cdn.it/image/1996931550/l-c.jpg",
+"https://pwm.im-cdn.it/image/1996931676/l-c.jpg",
+"https://pwm.im-cdn.it/image/1996931772/l-c.jpg",
+"https://pwm.im-cdn.it/image/1996931876/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/132113194/"
+},
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/54646669/"
+}
+],
+"notes": [
+"investment",
+"cheap"
+],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+240000
+]
+]
+},
+{
+"id": "i132123190",
+"price": 359000,
+"rooms": 3,
+"beds": 2,
+"baths": 2,
+"sqm": 75,
+"floor": 1,
+"level": "upper",
+"floorRaw": "1",
+"lift": true,
+"street": "Via delle Cave",
+"zone": "Colli Albani",
+"lat": 41.8716,
+"lon": 12.5305,
+"walk": 17,
+"side": false,
+"agency": "Agenzia Romana Immobiliare -A.R.I. srl",
+"agencies": 1,
+"desc": "TRILOCALE RISTRUTTURATO MAI ABITATO",
+"photos": [
+"https://pwm.im-cdn.it/image/2013902916/l-c.jpg",
+"https://pwm.im-cdn.it/image/1997285158/l-c.jpg",
+"https://pwm.im-cdn.it/image/1997285216/l-c.jpg",
+"https://pwm.im-cdn.it/image/1997285256/l-c.jpg",
+"https://pwm.im-cdn.it/image/1997285344/l-c.jpg",
+"https://pwm.im-cdn.it/image/1997285432/l-c.jpg",
+"https://pwm.im-cdn.it/image/1997285822/l-c.jpg",
+"https://pwm.im-cdn.it/image/1997286238/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/132123190/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+359000
+]
+]
+},
+{
+"id": "i132501476",
+"price": 299000,
+"rooms": 3,
+"beds": 2,
+"baths": 2,
+"sqm": 65,
+"floor": 1,
+"level": "upper",
+"floorRaw": "1",
+"lift": true,
+"street": "Via Manlio Torquato",
+"zone": "Furio Camillo",
+"lat": 41.8732,
+"lon": 12.5298,
+"walk": 15,
+"side": false,
+"agency": "Studio Legale Immobiliare Cordici",
+"agencies": 2,
+"desc": "VENDESI APPARTAMENTO ZONA TUSCOLANA In una delle zone più richieste e servite della Tuscolana, tra le fermate della Metro A Furio Camillo e Colli Albani, precisamente in Via Manlio Torquato, all’altez",
+"photos": [
+"https://pwm.im-cdn.it/image/2028583406/l-c.jpg",
+"https://pwm.im-cdn.it/image/2041029223/l-c.jpg",
+"https://pwm.im-cdn.it/image/2041029253/l-c.jpg",
+"https://pwm.im-cdn.it/image/2041029353/l-c.jpg",
+"https://pwm.im-cdn.it/image/2041029427/l-c.jpg",
+"https://pwm.im-cdn.it/image/2041029237/l-c.jpg",
+"https://pwm.im-cdn.it/image/2041029273/l-c.jpg",
+"https://pwm.im-cdn.it/image/2041029387/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/132501476/"
+},
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/55097292/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+299000
+]
+]
+},
+{
+"id": "i132923170",
+"price": 369000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 86,
+"floor": 4,
+"level": "upper",
+"floorRaw": "4",
+"lift": true,
+"street": "Via Portogruaro 3",
+"zone": "Villa Fiorelli",
+"lat": 41.880849,
+"lon": 12.522946,
+"walk": 2,
+"side": true,
+"agency": "Affiliato Tecnocasa: PONTE LUNGO MEDIAZIONI SRL",
+"agencies": 3,
+"desc": "VIA PORTOGRUARO (Ponte Lungo) In via Portogruaro, proponiamo la vendita di un appartamento 86 mq, situato al quarto piano di un edificio in tinta degli anni '50 dotato di ascensore, di totali nove piani. L'immobile, al suo interno, è composto da: ingresso, corridoio, soggiorno, due camere da letto, cucina abitabile, bagno, ripostiglio e un balconcino. L'appartamento è dotato di aria condizionata e di infissi doppio vetro in pvc/legno. La posizione è strategica, con servizi e trasporti pubblici facilmente accessibili, rendendo questa soluzione abitativa adatta a chi desidera vivere in una zona ben collegata e ricca di comodità.",
+"photos": [
+"https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61275501/images/66506979/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61275501/images/66506930/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61275501/images/66506924/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61275501/images/67669537/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61275501/images/67305121/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61275501/images/66506883/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61275501/images/67305457/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61275501/images/67534141/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61275501/images/67305441/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61275501/images/67534107/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61275501/images/67305583/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61275501/images/67533707/detail.jpeg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/132923170/"
+},
+{
+"site": "Tecnocasa",
+"url": "https://www.tecnocasa.it/vendita/appartamenti/roma/roma/61275501.html"
+},
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/54840280/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+369000
+]
+]
+},
+{
+"id": "i133008732",
+"price": 339000,
+"rooms": 3,
+"beds": 2,
+"baths": 3,
+"sqm": 75,
+"floor": 1,
+"level": "upper",
+"floorRaw": "1",
+"lift": true,
+"street": "Via Alba",
+"zone": "Re di Roma",
+"lat": 41.8802,
+"lon": 12.5195,
+"walk": 7,
+"side": true,
+"agency": "DB case",
+"agencies": 1,
+"desc": "TRILOCALE VIA ALBA",
+"photos": [
+"https://pwm.im-cdn.it/image/2032381448/l-c.jpg",
+"https://pwm.im-cdn.it/image/2017203004/l-c.jpg",
+"https://pwm.im-cdn.it/image/2017203036/l-c.jpg",
+"https://pwm.im-cdn.it/image/2017203056/l-c.jpg",
+"https://pwm.im-cdn.it/image/2017203078/l-c.jpg",
+"https://pwm.im-cdn.it/image/2017203096/l-c.jpg",
+"https://pwm.im-cdn.it/image/2017203114/l-c.jpg",
+"https://pwm.im-cdn.it/image/2017203136/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/133008732/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+339000
+]
+]
+},
+{
+"id": "i133095868",
+"price": 370000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 85,
+"floor": 4,
+"level": "upper",
+"floorRaw": "4 piano",
+"lift": true,
+"street": "Via Todi 24",
+"zone": "Furio Camillo",
+"lat": 41.879511,
+"lon": 12.528708,
+"walk": 10,
+"side": false,
+"agency": "Affiliato Tecnocasa: STUDIO APPIO TUSCOLANO SRL",
+"agencies": 3,
+"desc": "VIA TODI Via Nocera Umbra) Proponiamo in vendita in stabile signorile con servizio di portierato un immobile situato al terzo piano classificato come quarto piano catastale. L'appartamento si apre su un ampio ingresso che conduce alle diverse aree della casa. Il soggiorno è spazioso e luminoso, con accesso diretto a un balcone che offre una vista aperta, una camera matrimoniale di generose dimensioni, mentre la cameretta è perfetta come stanza per bambini o studio. La cucina è ampia e funzionale, dotata di un balcone che si affaccia su una chiostrina condominiale. Il bagno è funzionale e ben mantenuto, e vi è anche un ripostiglio che offre spazio aggiuntivo per la conservazione degli oggetti domestici. Lo stato originale dell’immobile, permette la personalizzazione secondo i gusti del nuovo proprietario. È disponibile un posto auto condominiale a rotazione, garantendo praticità e sicurez",
+"photos": [
+"https://cdn-media.medialabtc.it/it/agencies/rmck8/estates/61277730/images/67052519/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmck8/estates/61277730/images/66539673/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmck8/estates/61277730/images/66541479/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmck8/estates/61277730/images/66541474/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmck8/estates/61277730/images/66541464/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmck8/estates/61277730/images/66541525/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmck8/estates/61277730/images/66541524/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmck8/estates/61277730/images/66539682/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmck8/estates/61277730/images/66539688/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmck8/estates/61277730/images/66539676/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmck8/estates/61277730/images/66539669/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmck8/estates/61277730/images/66541519/detail.jpeg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/133095868/"
+},
+{
+"site": "Tecnocasa",
+"url": "https://www.tecnocasa.it/vendita/appartamenti/roma/roma/61277730.html"
+},
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/54863107/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+370000
+]
+]
+},
+{
+"id": "i133108090",
+"price": 339000,
+"rooms": 3,
+"beds": 1,
+"baths": 2,
+"sqm": 88,
+"floor": 1,
+"level": "upper",
+"floorRaw": "1",
+"lift": true,
+"street": "Viale Furio Camillo 54",
+"zone": "Furio Camillo",
+"lat": 41.875582,
+"lon": 12.524731,
+"walk": 8,
+"side": false,
+"agency": "My home",
+"agencies": 2,
+"desc": "Viale Furio Camillo -  In stabile con servizio di ascensore, proponiamo la vendita di un trilocale con ampio terrazzo.  METRATURA CALPESTABILE: - INTERNA: 78 mq - ESTERNA: 70 mq  La soluzione immobili",
+"photos": [
+"https://pwm.im-cdn.it/image/2019282736/l-c.jpg",
+"https://pwm.im-cdn.it/image/2019283188/l-c.jpg",
+"https://pwm.im-cdn.it/image/2019282648/l-c.jpg",
+"https://pwm.im-cdn.it/image/2019283100/l-c.jpg",
+"https://pwm.im-cdn.it/image/2019282308/l-c.jpg",
+"https://pwm.im-cdn.it/image/2019282402/l-c.jpg",
+"https://pwm.im-cdn.it/image/2019282720/l-c.jpg",
+"https://pwm.im-cdn.it/image/2019283442/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/133108090/"
+},
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/54877522/"
+}
+],
+"notes": [
+"renovate",
+"oneBed"
+],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+339000
+]
+]
+},
+{
+"id": "i133156934",
+"price": 370000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 63,
+"floor": 6,
+"level": "upper",
+"floorRaw": "6",
+"lift": true,
+"street": "Via Cesare Baronio",
+"zone": "Appio Latino",
+"lat": 41.8736,
+"lon": 12.5212,
+"walk": 12,
+"side": false,
+"agency": "Intermed Consulenze Immobiliari",
+"agencies": 2,
+"desc": "Superattico trilocale con terrazzo di 60 mq APPIO LATINO Nelle immediate vicinanze della fermata Metro A \"Furio Camillo\", precisamente in Via Cesare Baronio, la Intermed Consulenze Immobiliari di Osca",
+"photos": [
+"https://pwm.im-cdn.it/image/2020339722/l-c.jpg",
+"https://pwm.im-cdn.it/image/2020339696/l-c.jpg",
+"https://pwm.im-cdn.it/image/2020339954/l-c.jpg",
+"https://pwm.im-cdn.it/image/2020339998/l-c.jpg",
+"https://pwm.im-cdn.it/image/2020340032/l-c.jpg",
+"https://pwm.im-cdn.it/image/2020339934/l-c.jpg",
+"https://pwm.im-cdn.it/image/2020339912/l-c.jpg",
+"https://pwm.im-cdn.it/image/2020339900/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/133156934/"
+},
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/54926138/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+370000
+]
+]
+},
+{
+"id": "i133286304",
+"price": 370000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 78,
+"floor": 0,
+"level": "ground",
+"floorRaw": "piano terra",
+"lift": null,
+"street": "Via Alba 6",
+"zone": "Re di Roma",
+"lat": 41.879616,
+"lon": 12.517865,
+"walk": 8,
+"side": true,
+"agency": "Property Dev",
+"agencies": 1,
+"desc": "Via Alba 6 – Villetta indipendente con ampio giardino In Via Alba 6 - zona San Giovanni, Piazza Re di Roma - proponiamo la vendita di una casa indipendente cielo-terra di circa 78 mq, completamente da",
+"photos": [
+"https://images-1.casa.it/800x600/listing/0/a1/72/ec/845050732.jpg",
+"https://images-1.casa.it/800x600/listing/0/1b/7c/11/845050733.jpg",
+"https://images-1.casa.it/800x600/listing/0/f8/72/1f/845050730.jpg",
+"https://images-1.casa.it/800x600/listing/0/e8/d0/07/845050731.jpg",
+"https://images-1.casa.it/800x600/listing/0/bf/f4/6d/845050729.jpg",
+"https://images-1.casa.it/800x600/listing/0/d6/7b/ac/845050700.jpg",
+"https://images-1.casa.it/800x600/listing/0/85/19/b6/845050804.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/133286304/"
+},
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/54913689/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+370000
+]
+]
+},
+{
+"id": "i133543128",
+"price": 350000,
+"rooms": 3,
+"beds": 2,
+"baths": 2,
+"sqm": 70,
+"floor": 2,
+"level": "upper",
+"floorRaw": "2",
+"lift": true,
+"street": "Via Tuscolana 194",
+"zone": "Re di Roma",
+"lat": 41.879629,
+"lon": 12.521269,
+"walk": 3,
+"side": true,
+"agency": "Affiliato Tecnocasa: PONTE LUNGO MEDIAZIONI SRL",
+"agencies": 3,
+"desc": "VIA TUSCOLANA (Ponte Lungo) A due passi dalla fermata metro A 'Ponte Lungo' e dalla stazione Tuscolana, proponiamo in via Tuscolana la vendita di un trilocale totalmente ristrutturato, posto al secondo piano di uno stabile in tinta di totale dieci piani. L'immobile internamente è composto da: open space con cucina a vista, due camere da letto matrimoniali e doppi servizi di cui uno interno ad una camera. L'appartamento è attualmente locato fino al 31 MArzo 2029, con una rendita annua di 12.000,00 €.",
+"photos": [
+"https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61277063/images/66767715/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61277063/images/66767713/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61277063/images/66767654/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61277063/images/66767650/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61277063/images/66767648/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61277063/images/66767642/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61277063/images/66887300/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61277063/images/66831751/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61277063/images/66886638/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61277063/images/66886536/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61277063/images/66886696/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61277063/images/66887213/detail.jpeg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/133543128/"
+},
+{
+"site": "Tecnocasa",
+"url": "https://www.tecnocasa.it/vendita/appartamenti/roma/roma/61277063.html"
+},
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/54983508/"
+}
+],
+"notes": [
+"occupied"
+],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+350000
+]
+]
+},
+{
+"id": "i133776784",
+"price": 299000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 71,
+"floor": 0,
+"level": "ground",
+"floorRaw": "piano terra",
+"lift": true,
+"street": "Via della Caffarelletta 44",
+"zone": "Appio Latino",
+"lat": 41.869533,
+"lon": 12.518249,
+"walk": 20,
+"side": false,
+"agency": "Notaria s.r.l.s.",
+"agencies": 2,
+"desc": "Nel prestigioso quartiere Appio Latino, a soli 700 metri dalla fermata Metro A Furio Camillo e immerso nella tranquillità di una delle zone più richieste della Capitale, proponiamo in vendita un silen",
+"photos": [
+"https://pwm.im-cdn.it/image/2034303922/l-c.jpg",
+"https://pwm.im-cdn.it/image/2034303924/l-c.jpg",
+"https://pwm.im-cdn.it/image/2034303926/l-c.jpg",
+"https://pwm.im-cdn.it/image/2034303928/l-c.jpg",
+"https://pwm.im-cdn.it/image/2034303932/l-c.jpg",
+"https://pwm.im-cdn.it/image/2034303934/l-c.jpg",
+"https://pwm.im-cdn.it/image/2034303936/l-c.jpg",
+"https://pwm.im-cdn.it/image/2034303938/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/133776784/"
+},
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/55041653/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+299000
+]
+]
+},
+{
+"id": "i133788906",
+"price": 359000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 75,
+"floor": 3,
+"level": "upper",
+"floorRaw": "3",
+"lift": null,
+"street": "Via Appia Nuova 196",
+"zone": "Appio Latino",
+"lat": 41.880905,
+"lon": 12.514906,
+"walk": 12,
+"side": true,
+"agency": "Grimaldi Immobiliare Roma Tuscolana",
+"agencies": 2,
+"desc": "PIAZZA RE DI ROMA - APPIA NUOVA APPIA NUOVA – RE DI ROMA  Nelle immediate vicinanze di Piazza Re di Roma, in un contesto ricco di servizi e perfettamente collegato, proponiamo in vendita un appartamen",
+"photos": [
+"https://pwm.im-cdn.it/image/2067051849/l-c.jpg",
+"https://pwm.im-cdn.it/image/2034616724/l-c.jpg",
+"https://pwm.im-cdn.it/image/2034616742/l-c.jpg",
+"https://pwm.im-cdn.it/image/2034617016/l-c.jpg",
+"https://pwm.im-cdn.it/image/2034617032/l-c.jpg",
+"https://pwm.im-cdn.it/image/2034617056/l-c.jpg",
+"https://pwm.im-cdn.it/image/2034617074/l-c.jpg",
+"https://pwm.im-cdn.it/image/2034617100/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/133788906/"
+},
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/54636007/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+359000
+]
+]
+},
+{
+"id": "i134052753",
+"price": 369000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 57,
+"floor": 6,
+"level": "upper",
+"floorRaw": "6",
+"lift": true,
+"street": "Via Monselice",
+"zone": "Villa Fiorelli",
+"lat": 41.8798,
+"lon": 12.5223,
+"walk": 2,
+"side": true,
+"agency": "Agenzia Romana Immobiliare -A.R.I. srl",
+"agencies": 1,
+"desc": "VIA MONSELICE – LUMINOSISSIMO TRILOCALE CON BALCONE",
+"photos": [
+"https://pwm.im-cdn.it/image/2040621521/l-c.jpg",
+"https://pwm.im-cdn.it/image/2040621727/l-c.jpg",
+"https://pwm.im-cdn.it/image/2040621755/l-c.jpg",
+"https://pwm.im-cdn.it/image/2040621787/l-c.jpg",
+"https://pwm.im-cdn.it/image/2040621819/l-c.jpg",
+"https://pwm.im-cdn.it/image/2040621847/l-c.jpg",
+"https://pwm.im-cdn.it/image/2040621997/l-c.jpg",
+"https://pwm.im-cdn.it/image/2040622083/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/134052753/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+369000
+]
+]
+},
+{
+"id": "i134319893",
+"price": 350000,
+"rooms": 5,
+"beds": 2,
+"baths": 1,
+"sqm": 85,
+"floor": 6,
+"level": "upper",
+"floorRaw": "6",
+"lift": true,
+"street": "Via Coriolano",
+"zone": "Furio Camillo",
+"lat": 41.87350082,
+"lon": 12.52698994,
+"walk": 12,
+"side": false,
+"agency": "",
+"agencies": 1,
+"desc": "",
+"photos": [
+"https://pwm.im-cdn.it/image/2046171805/l-c.jpg",
+"https://pwm.im-cdn.it/image/2046171827/l-c.jpg",
+"https://pwm.im-cdn.it/image/2046171831/l-c.jpg",
+"https://pwm.im-cdn.it/image/2046171839/l-c.jpg",
+"https://pwm.im-cdn.it/image/2046172493/l-c.jpg",
+"https://pwm.im-cdn.it/image/2046173315/l-c.jpg",
+"https://pwm.im-cdn.it/image/2046173743/l-c.jpg",
+"https://pwm.im-cdn.it/image/2046174575/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/134319893/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+350000
+]
+]
+},
+{
+"id": "i134377375",
+"price": 219000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 84,
+"floor": 0,
+"level": "ground",
+"floorRaw": "piano terra",
+"lift": true,
+"street": "Via Dacia",
+"zone": "Re di Roma",
+"lat": 41.8784,
+"lon": 12.51,
+"walk": 19,
+"side": true,
+"agency": "Affiliato Tecnocasa: STUDIO IMMOBILIARE MAGNA GRECIA SRL",
+"agencies": 1,
+"desc": "",
+"photos": [
+"https://pwm.im-cdn.it/image/2053500905/l-c.jpg",
+"https://pwm.im-cdn.it/image/2051504403/l-c.jpg",
+"https://pwm.im-cdn.it/image/2050494633/l-c.jpg",
+"https://pwm.im-cdn.it/image/2050494619/l-c.jpg",
+"https://pwm.im-cdn.it/image/2050494621/l-c.jpg",
+"https://pwm.im-cdn.it/image/2050494623/l-c.jpg",
+"https://pwm.im-cdn.it/image/2050494629/l-c.jpg",
+"https://pwm.im-cdn.it/image/2050494617/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/134377375/"
+}
+],
+"notes": [
+"cheap"
+],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+219000
+]
+]
+},
+{
+"id": "i134390901",
+"price": 339000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 70,
+"floor": 4,
+"level": "upper",
+"floorRaw": "4 piano",
+"lift": true,
+"street": "Via Evandro",
+"zone": "Furio Camillo",
+"lat": 41.8726,
+"lon": 12.5309,
+"walk": 16,
+"side": false,
+"agency": "Affiliato Tecnorete: STUDIO S.M. AUSILIATRICE SRL",
+"agencies": 1,
+"desc": "VIA EVANDRO – Proponiamo in vendita un elegante trilocale di 70 mq, situato al quarto piano di uno stabile signorile in cortina di sette piani, dotato di ascensore. L’app",
+"photos": [
+"https://pwm.im-cdn.it/image/2061415759/l-c.jpg",
+"https://pwm.im-cdn.it/image/2047682699/l-c.jpg",
+"https://pwm.im-cdn.it/image/2047682705/l-c.jpg",
+"https://pwm.im-cdn.it/image/2047682711/l-c.jpg",
+"https://pwm.im-cdn.it/image/2047682713/l-c.jpg",
+"https://pwm.im-cdn.it/image/2047682715/l-c.jpg",
+"https://pwm.im-cdn.it/image/2047682719/l-c.jpg",
+"https://pwm.im-cdn.it/image/2047682721/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/134390901/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+339000
+]
+]
+},
+{
+"id": "i134610549",
+"price": 249000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 69,
+"floor": 0,
+"level": "ground",
+"floorRaw": "seminterrato",
+"lift": true,
+"street": "Via Rocca Priora",
+"zone": "Colli Albani",
+"lat": 41.8704,
+"lon": 12.5312,
+"walk": 20,
+"side": false,
+"agency": "Massimo Immobiliare",
+"agencies": 1,
+"desc": "APPIA NUOVA COLLI ALBANI TRILOCALE RISTRUTTURATO",
+"photos": [
+"https://pwm.im-cdn.it/image/2053837769/l-c.jpg",
+"https://pwm.im-cdn.it/image/2053837759/l-c.jpg",
+"https://pwm.im-cdn.it/image/2053837787/l-c.jpg",
+"https://pwm.im-cdn.it/image/2053837813/l-c.jpg",
+"https://pwm.im-cdn.it/image/2053837857/l-c.jpg",
+"https://pwm.im-cdn.it/image/2053838081/l-c.jpg",
+"https://pwm.im-cdn.it/image/2053838021/l-c.jpg",
+"https://pwm.im-cdn.it/image/2053838069/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/134610549/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+249000
+]
+]
+},
+{
+"id": "i134647727",
+"price": 380000,
+"rooms": 3,
+"beds": 2,
+"baths": 2,
+"sqm": 85,
+"floor": 4,
+"level": "upper",
+"floorRaw": "4 piano",
+"lift": null,
+"street": "Via Cutilia",
+"zone": "Re di Roma",
+"lat": 41.8793,
+"lon": 12.5091,
+"walk": 19,
+"side": true,
+"agency": "Affiliato Tecnocasa: STUDIO IMMOBILIARE MAGNA GRECIA SRL",
+"agencies": 1,
+"desc": "",
+"photos": [
+"https://pwm.im-cdn.it/image/2064045891/l-c.jpg",
+"https://pwm.im-cdn.it/image/2054784911/l-c.jpg",
+"https://pwm.im-cdn.it/image/2054785299/l-c.jpg",
+"https://pwm.im-cdn.it/image/2054785303/l-c.jpg",
+"https://pwm.im-cdn.it/image/2054785307/l-c.jpg",
+"https://pwm.im-cdn.it/image/2054785311/l-c.jpg",
+"https://pwm.im-cdn.it/image/2054785315/l-c.jpg",
+"https://pwm.im-cdn.it/image/2054785319/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/134647727/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+380000
+]
+]
+},
+{
+"id": "i134714955",
+"price": 365000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 77,
+"floor": 2,
+"level": "upper",
+"floorRaw": "2",
+"lift": false,
+"street": "Via Raffaele De Cesare",
+"zone": "Appio Latino",
+"lat": 41.8724,
+"lon": 12.5216,
+"walk": 14,
+"side": false,
+"agency": "Affiliato Tecnorete: IMMOBILIARE APPIO LATINO SRL",
+"agencies": 3,
+"desc": "Nel cuore dell'Appio Latino, in Via Raffaele De Cesare , proponiamo in vendita un trilocale situato al secondo piano di una palazzina senza ascensore degli anni '40, in una delle strade più centrali e servite del quartiere. L'appartamento si distingue per una distribuzione degli ambienti funzionale e per una piacevole luminosità naturale, caratteristiche che lo rendono una soluzione interessante sia per chi è alla ricerca di una nuova casa, sia per chi desidera effettuare un investimento immobiliare. L'ingresso introduce alla prima parte dell'abitazione, dove troviamo due camere, per poi proseguire attraverso un comodo disimpegno che conduce alla cucina e alla terza camera. Completa la proprietà un bagno finestrato. La disposizione interna offre una netta distinzione tra gli ambienti e permette di organizzare gli spazi in modo pratico, adattandoli alle diverse esigenze abitative. L'immob",
+"photos": [
+"https://cdn-media.medialabtc.it/it/agencies/rm1va/estates/61299730/images/67193041/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rm1va/estates/61299730/images/67193040/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rm1va/estates/61299730/images/67193047/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rm1va/estates/61299730/images/67193043/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rm1va/estates/61299730/images/67193049/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rm1va/estates/61299730/images/67193050/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rm1va/estates/61299730/images/67193045/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rm1va/estates/61299730/images/67193260/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rm1va/estates/61299730/images/67193044/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rm1va/estates/61299730/images/67193046/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rm1va/estates/61299730/images/67193052/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rm1va/estates/61299730/images/67193048/detail.jpeg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/134714955/"
+},
+{
+"site": "Tecnocasa",
+"url": "https://www.tecnocasa.it/vendita/appartamenti/roma/roma/61299730.html"
+},
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/55211581/"
+}
+],
+"notes": [
+"occupied",
+"investment"
+],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+365000
+]
+]
+},
+{
+"id": "i134868627",
+"price": 163000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 52,
+"floor": 0,
+"level": "ground",
+"floorRaw": "seminterrato",
+"lift": true,
+"street": "Via Mirandola",
+"zone": "Villa Fiorelli",
+"lat": 41.8839,
+"lon": 12.5245,
+"walk": 10,
+"side": true,
+"agency": "Casa & Co. Immobiliare",
+"agencies": 1,
+"desc": "UN TRILOCALE AD UN PREZZO INTERESSANTE € 169.000 – 51 mq commerciali – Spazio esterno di proprietà. Vivere in uno dei quartieri più ricercati di Roma, senza dover necessa",
+"photos": [
+"https://pwm.im-cdn.it/image/2063226249/l-c.jpg",
+"https://pwm.im-cdn.it/image/2063226297/l-c.jpg",
+"https://pwm.im-cdn.it/image/2063226227/l-c.jpg",
+"https://pwm.im-cdn.it/image/2063226237/l-c.jpg",
+"https://pwm.im-cdn.it/image/2063226261/l-c.jpg",
+"https://pwm.im-cdn.it/image/2063226273/l-c.jpg",
+"https://pwm.im-cdn.it/image/2063226331/l-c.jpg",
+"https://pwm.im-cdn.it/image/2063226387/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/134868627/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+163000
+]
+]
+},
+{
+"id": "i134899319",
+"price": 349000,
+"rooms": 3,
+"beds": 2,
+"baths": 2,
+"sqm": 123,
+"floor": 0,
+"level": "ground",
+"floorRaw": "piano terra",
+"lift": true,
+"street": "Via Appia Nuova 572",
+"zone": "Colli Albani",
+"lat": 41.870214,
+"lon": 12.52708,
+"walk": 19,
+"side": false,
+"agency": "Quadrifoglio immobiliare Colli Albani",
+"agencies": 2,
+"desc": "Roma, Appio Latino – Via Appia Nuova, all’interno dell’esclusivo complesso residenziale “La Palmetta”, in un contesto signorile, curato e riservato, proponiamo in vendita un ampio appartamento di 123 mq, in buono stato manutentivo",
+"photos": [
+"https://pwm.im-cdn.it/image/2060569629/l-c.jpg",
+"https://pwm.im-cdn.it/image/2060568295/l-c.jpg",
+"https://pwm.im-cdn.it/image/2060568339/l-c.jpg",
+"https://pwm.im-cdn.it/image/2060568101/l-c.jpg",
+"https://pwm.im-cdn.it/image/2060568157/l-c.jpg",
+"https://pwm.im-cdn.it/image/2060568203/l-c.jpg",
+"https://pwm.im-cdn.it/image/2060568259/l-c.jpg",
+"https://pwm.im-cdn.it/image/2060568383/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/134899319/"
+},
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/55253845/"
+}
+],
+"notes": [
+"cheap"
+],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+349000
+]
+]
+},
+{
+"id": "i134981429",
+"price": 320000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 85,
+"floor": 1,
+"level": "upper",
+"floorRaw": "1",
+"lift": null,
+"street": "Via Antonio degli Effetti",
+"zone": "Appio Latino",
+"lat": 41.8752,
+"lon": 12.5175,
+"walk": 12,
+"side": false,
+"agency": "Berardo Immobiliare®",
+"agencies": 1,
+"desc": "Appartamento di 85 m² con 3 locali a Roma. Rif: (134981429) - Nel cuore del quartiere Appio Latino, precisamente in Via Antonio degli Effetti 33, proponiamo in vendita un appartamento di circa 85 mq, posto al primo piano di una palazzina servita da ascensore. L'immobile presenta una distribuzione degli spazi comoda e funzionale, con ambienti di generose dimensioni che si prestano alle diverse esigenze abitative. Entrando troviamo un ingresso che conduce al soggiorno e alla cucina separata, mentre la zona notte è composta da una spaziosa camera matrimoniale e da una seconda camera, ideale per i figli, per gli ospiti o da utilizzare come studio. Completano la proprietà un bagno, un pratico ripostiglio e un balcone. Gli spazi interni, ben organizzati e facilmente personalizzabili, rendono l'appartamento una soluzione adatta sia a una famiglia sia a chi cerca una casa con una metratura confo",
+"photos": [
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/d2/d29d3a21-201a-4708-be8f-f4eda12d7e1c?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/6c/6cacf313-0c50-4bb2-9920-05f3f5e58c1c?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/de/de941bcd-16c8-4afe-9297-82f2f9960074?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/e5/e5184636-2bb6-4354-89d1-8887bf4d7882?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/cf/cfecb6e1-ace3-4dcf-9bcf-787d9558241c?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/a1/a1eb276d-7e5a-42f3-8b10-3b7aa52a0eae?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/a2/a28b1e85-7979-42a8-b61e-a687ca1450d4?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/8e/8e1af04a-2b3d-45ed-8dba-82c6a2876f4c?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/a4/a461f645-3499-4909-a1e4-ddc1888a0b36?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/79/797ed85e-271a-42f4-a6ca-b73346254809?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/bc/bcc93a4e-e9e2-4d6b-a4aa-1de52592faf8?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/92/92b1f4fe-c9c6-4a58-8e15-d42a0cda8175?rule=gallery-desktop-1x-auto"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/134981429/"
+},
+{
+"site": "Subito",
+"url": "https://www.subito.it/appartamenti/appartamento-di-85-m²-con-3-locali-a-roma-roma-669427558.htm"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+320000
+]
+]
+},
+{
+"id": "i135029265",
+"price": 370000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 78,
+"floor": 2,
+"level": "upper",
+"floorRaw": "2",
+"lift": null,
+"street": "Via Veturia",
+"zone": "Furio Camillo",
+"lat": 41.8766,
+"lon": 12.5221,
+"walk": 6,
+"side": false,
+"agency": "Bloom Immobiliare",
+"agencies": 1,
+"desc": "ROMA – VIA VETURIA | TRILOCALE",
+"photos": [
+"https://pwm.im-cdn.it/image/2067427093/l-c.jpg",
+"https://pwm.im-cdn.it/image/2064133633/l-c.jpg",
+"https://pwm.im-cdn.it/image/2064133647/l-c.jpg",
+"https://pwm.im-cdn.it/image/2064133655/l-c.jpg",
+"https://pwm.im-cdn.it/image/2064133671/l-c.jpg",
+"https://pwm.im-cdn.it/image/2064133687/l-c.jpg",
+"https://pwm.im-cdn.it/image/2064133697/l-c.jpg",
+"https://pwm.im-cdn.it/image/2064133711/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/135029265/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+370000
+]
+]
+},
+{
+"id": "i135569607",
+"price": 379000,
+"rooms": 4,
+"beds": 3,
+"baths": 2,
+"sqm": 109,
+"floor": 3,
+"level": "upper",
+"floorRaw": "3",
+"lift": true,
+"street": "Via Fabio Numerio",
+"zone": "Furio Camillo",
+"lat": 41.8775,
+"lon": 12.5225,
+"walk": 5,
+"side": false,
+"agency": "Affiliato Tecnocasa: STUDIO APPIO ALBERONE SRL",
+"agencies": 4,
+"desc": "4 LOCALI A ROMA. VIA FABIO NUMERIO - Appartamento di AMPIA METRATURA posto al terzo piano di un ELEGANTISSIMO PALAZZO IN CORTINA, MOLTO CURATO, sia internamente che esternamente. Composto da ingresso, sala (con doppio accesso), 2 camere, cameretta, disimpegno, cucina abitabile, 2 bagni (entrambi con finestra), ripostiglio, balcone (vivibile). L'androne del palazzo è interamente rivestito in LEGNO E MARMO; inoltre il condominio è dotato di TELECAMERE DI VIDEOSORVEGLIANZA e di VIDEOCITOFONO. L'appartamento risulta essere PARTICOLARMENTE LUMINOSO e SOLEGGIATO e gode di una TRIPLA ESPOSIZIONE che consente un' OTTIMA AERAZIONE di tutti gli ambienti. Uno dei lati confina con FF.SS. Ubicato in zona strategica e centrale della Capitale con tutti i servizi nelle immediate vicinanze; tra cui : la fermata della Metropolitana, linea A 'Furio Camillo'; la Stazione Ferroviaria 'Tuscolana'; il Centro C",
+"photos": [
+"https://cdn-media.medialabtc.it/it/agencies/rmcka/estates/61311501/images/67543386/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmcka/estates/61311501/images/67543384/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmcka/estates/61311501/images/67543381/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmcka/estates/61311501/images/67543376/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmcka/estates/61311501/images/67543372/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmcka/estates/61311501/images/67543369/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmcka/estates/61311501/images/67543366/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmcka/estates/61311501/images/67543365/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmcka/estates/61311501/images/67543352/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmcka/estates/61311501/images/67543348/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmcka/estates/61311501/images/67543380/detail.jpeg",
+"https://cdn-media.medialabtc.it/it/agencies/rmcka/estates/61311501/images/67543385/detail.jpeg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/135569607/"
+},
+{
+"site": "Tecnocasa",
+"url": "https://www.tecnocasa.it/vendita/appartamenti/roma/roma/61311501.html"
+},
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/55426547/"
+},
+{
+"site": "Subito",
+"url": "https://www.subito.it/appartamenti/4-locali-a-roma-roma-671586599.htm"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+379000
+]
+]
+},
+{
+"id": "i135597213",
+"price": 350000,
+"rooms": 5,
+"beds": null,
+"baths": 1,
+"sqm": 140,
+"floor": 0,
+"level": "ground",
+"floorRaw": "piano terra",
+"lift": null,
+"street": "Via Monza",
+"zone": "San Giovanni",
+"lat": 41.8854,
+"lon": 12.5153,
+"walk": 15,
+"side": true,
+"agency": "FRIMM PROGEA",
+"agencies": 1,
+"desc": "SAN GIOVANNI/RE DI ROMA – VIA TERNI ANGOLO VIA MONZA - OTTIMA OPPORTUNITÀ IMMOBILIARE – CON POTENZIALITÀ DI TRASFORMAZIONE IN DUE UNITÀ INDIPENDENTI  Nel quartiere San Giovanni, in via Terni, all'ango",
+"photos": [
+"https://images-1.casa.it/800x600/listing/0/30/b0/42/851676131.jpg",
+"https://images-1.casa.it/800x600/listing/0/a8/b3/66/851676216.jpg",
+"https://images-1.casa.it/800x600/listing/0/b7/a1/73/851676217.jpg",
+"https://images-1.casa.it/800x600/listing/0/2e/56/84/851676218.jpg",
+"https://images-1.casa.it/800x600/listing/0/87/1f/a7/851676219.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/135597213/"
+},
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/55075298/"
+}
+],
+"notes": [
+"cheap"
+],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+350000
+]
+]
+},
+{
+"id": "i135833147",
+"price": 365000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 102,
+"floor": 2,
+"level": "upper",
+"floorRaw": "2",
+"lift": true,
+"street": "Via Saluzzo 19",
+"zone": "Re di Roma",
+"lat": 41.879041,
+"lon": 12.51886,
+"walk": 6,
+"side": true,
+"agency": "Santillo Case",
+"agencies": 1,
+"desc": "Rif: s 67/26 – tel – 06.37894977 – tel – – santillo case – *** in palazzina signorile di soli 4 piani in cortina - lato appia nuova - secondo piano con balcone - interni 100 metri quadri con balcone - appartamento molto luminoso -",
+"photos": [
+"https://pwm.im-cdn.it/image/2084048869/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084641009/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084048877/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084048881/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084048885/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084048889/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084048893/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084048897/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/135833147/"
+},
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/55411497/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+365000
+]
+]
+},
+{
+"id": "i135833241",
+"price": 349000,
+"rooms": 3,
+"beds": 2,
+"baths": 2,
+"sqm": 70,
+"floor": 1,
+"level": "upper",
+"floorRaw": "1",
+"lift": true,
+"street": "Via Portogruaro",
+"zone": "Villa Fiorelli",
+"lat": 41.8807,
+"lon": 12.523,
+"walk": 2,
+"side": true,
+"agency": "Santillo Case",
+"agencies": 1,
+"desc": "Rif: s 10/26 – tel – 06.37894977 – tel – – santillo case – ***splendida opportunita’ d'investimento a piazza ragusa - ristrutturato - a due passi dalla metropolitana ponte lungo - tra la stazione tusc",
+"photos": [
+"https://pwm.im-cdn.it/image/2084051083/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084638545/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084051093/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084051097/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084051101/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084051107/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084051111/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084051115/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/135833241/"
+},
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/53271908/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+349000
+]
+]
+},
+{
+"id": "i135840807",
+"price": 375000,
+"rooms": 4,
+"beds": 2,
+"baths": 1,
+"sqm": 75,
+"floor": 3,
+"level": "upper",
+"floorRaw": "3",
+"lift": true,
+"street": "Via Gallarate 15",
+"zone": "Villa Fiorelli",
+"lat": 41.887782,
+"lon": 12.521541,
+"walk": 15,
+"side": true,
+"agency": "FINELLI IMMOBILIARE",
+"agencies": 2,
+"desc": "Affascinante Appartamento nel Cuore della Città  Scopri questo splendido appartamento situato al terzo piano con ascensore, perfetto per chi ricerca comfort e praticità in una posizione centrale.  L'i",
+"photos": [
+"https://pwm.im-cdn.it/image/2084187641/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084188235/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084188237/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084188241/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084188231/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084187649/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084187647/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084187499/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/135840807/"
+},
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/55499840/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+375000
+]
+]
+},
+{
+"id": "i135850127",
+"price": 279000,
+"rooms": 3,
+"beds": 2,
+"baths": 2,
+"sqm": 74,
+"floor": 0,
+"level": "ground",
+"floorRaw": "piano terra",
+"lift": null,
+"street": "Via Aosta",
+"zone": "Re di Roma",
+"lat": 41.8839,
+"lon": 12.515,
+"walk": 14,
+"side": true,
+"agency": "RE/MAX Maison",
+"agencies": 3,
+"desc": "Nel cuore di una delle zone più ricercate e vivaci di Roma, in Via Aosta, tra l'eleganza residenziale e la vivacità commerciale del quartiere San Giovanni, proponiamo in vendita un immobile che unisce posizione strategica, comfort",
+"photos": [
+"https://doc9yh1c57ux2.cloudfront.net/properties/1101224/cbd318f0be92.jpeg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/640x0/properties/1101224/cbd318f0be92.jpeg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/750x0/properties/1101224/cbd318f0be92.jpeg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/828x0/properties/1101224/cbd318f0be92.jpeg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/1080x0/properties/1101224/cbd318f0be92.jpeg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/1200x0/properties/1101224/cbd318f0be92.jpeg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/1920x0/properties/1101224/cbd318f0be92.jpeg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/2048x0/properties/1101224/cbd318f0be92.jpeg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/384x0/properties/1101224/cbd318f0be92.jpeg",
+"https://doc9yh1c57ux2.cloudfront.net/properties/1101224/b25435cd8f57.jpeg",
+"https://doc9yh1c57ux2.cloudfront.net/properties/1101224/b013bc9e2798.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/properties/1101224/b54a0a2b75a3.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/135850127/"
+},
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/55502387/"
+},
+{
+"site": "RE/MAX",
+"url": "https://maison.remax.it/vendita-appartamento/roma/re-di-roma-san-giovanni-31411019-366"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+279000
+]
+]
+},
+{
+"id": "i135876237",
+"price": 379000,
+"rooms": 3,
+"beds": 2,
+"baths": 1,
+"sqm": 95,
+"floor": 7,
+"level": "upper",
+"floorRaw": "7",
+"lift": true,
+"street": "Via Ariccia",
+"zone": "Colli Albani",
+"lat": 41.87,
+"lon": 12.5303,
+"walk": 19,
+"side": false,
+"agency": "Area-Re Realty Store",
+"agencies": 1,
+"desc": "COLLI ALBANI – SETTIMO PIANO CON DOPPIA ESPOSIZIONE",
+"photos": [
+"https://pwm.im-cdn.it/image/2084977539/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084980919/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084977415/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084977601/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084977615/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084977625/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084977633/l-c.jpg",
+"https://pwm.im-cdn.it/image/2084977641/l-c.jpg"
+],
+"links": [
+{
+"site": "Immobiliare.it",
+"url": "https://www.immobiliare.it/annunci/135876237/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+379000
+]
+]
+},
+{
+"id": "c49063205",
+"price": 360000,
+"rooms": 3,
+"beds": null,
+"baths": 1,
+"sqm": 74,
+"floor": 7,
+"level": "upper",
+"floorRaw": "7° piano",
+"lift": null,
+"street": "Via Ariccia 19a",
+"zone": "Colli Albani",
+"lat": 41.869976,
+"lon": 12.53009,
+"walk": 19,
+"side": false,
+"agency": "",
+"agencies": 1,
+"desc": "Appartamento ristrutturato nel 2019. Ampio balcone con vista sul parco della caffarella, accessibile da due locali. Impianto di allarme. Esposizione a est di tutti i locali. Condominio con Impianto di",
+"photos": [
+"https://images-1.casa.it/800x600/fp/ec78b2adf8f908009fa2be7681965322"
+],
+"links": [
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/49063205/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+360000
+]
+]
+},
+{
+"id": "c53042061",
+"price": 295000,
+"rooms": 3,
+"beds": null,
+"baths": 1,
+"sqm": 75,
+"floor": 3,
+"level": "upper",
+"floorRaw": "3° piano",
+"lift": null,
+"street": "Via Eurialo",
+"zone": "Colli Albani",
+"lat": 41.873342,
+"lon": 12.526379,
+"walk": 13,
+"side": false,
+"agency": "Immobiliare Mastroianni srl",
+"agencies": 1,
+"desc": "Furio Camillo - Via Eurialo - adiac Metro A - zona ottimamente servita - Piano 3 - mq 75 - doppia esposizione - luminoso - silenzioso - composto di: ingresso - 2 camere - cucina abitabile - bagno - ba",
+"photos": [
+"https://images-1.casa.it/800x600/listing/0/b8/e5/40/785129510.jpg",
+"https://images-1.casa.it/800x600/listing/0/14/eb/7b/758665525.jpg",
+"https://images-1.casa.it/800x600/listing/0/bd/96/3c/758665462.jpg",
+"https://images-1.casa.it/800x600/listing/0/49/bc/92/758664786.jpg",
+"https://images-1.casa.it/800x600/listing/0/c7/f1/62/758665504.jpg",
+"https://images-1.casa.it/800x600/listing/0/04/d0/4f/758665523.jpg",
+"https://images-1.casa.it/800x600/listing/0/6b/ca/36/758665505.jpg",
+"https://images-1.casa.it/800x600/listing/0/3c/b7/43/758665524.jpg"
+],
+"links": [
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/53042061/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+295000
+]
+]
+},
+{
+"id": "c54994699",
+"price": 350000,
+"rooms": 3,
+"beds": null,
+"baths": 1,
+"sqm": 100,
+"floor": 2,
+"level": "upper",
+"floorRaw": "2° piano",
+"lift": null,
+"street": "Via Montefalco",
+"zone": "Colli Albani",
+"lat": 41.879936,
+"lon": 12.52916,
+"walk": 11,
+"side": false,
+"agency": "MM Servizi Immobiliari",
+"agencies": 1,
+"desc": "Via Montefalco, Roma (Tuscolano)  Luminoso ppartamento posto al secondo piano, in una zona residenziale ben servita del quartiere Tuscolano, a pochi passi dai mezzi pubblici e dalla fermata metro A Fu",
+"photos": [
+"https://images-1.casa.it/800x600/listing/0/1f/7d/13/851339901.jpg"
+],
+"links": [
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/54994699/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+350000
+]
+]
+},
+{
+"id": "c55021138",
+"price": 369000,
+"rooms": 3,
+"beds": null,
+"baths": 1,
+"sqm": 100,
+"floor": 1,
+"level": "upper",
+"floorRaw": "1° piano",
+"lift": null,
+"street": "Via Albano 12",
+"zone": "Colli Albani",
+"lat": 41.871394,
+"lon": 12.53326,
+"walk": 20,
+"side": false,
+"agency": "Target casa di salvatore perrella",
+"agencies": 1,
+"desc": "COLLI ALBANI in Via Albano delizioso piccolo stabile in cortina di soli quattro piani, dotato di ascensore, appartamento trilocale posto al piano primo con spazioso TERRAZZO di circa 40 mq doppia espo",
+"photos": [
+"https://images-1.casa.it/800x600/listing/0/f6/9c/fc/855677752.jpg",
+"https://images-1.casa.it/800x600/listing/0/d6/47/4f/849426661.jpg",
+"https://images-1.casa.it/800x600/listing/0/6d/7f/19/849429010.jpg",
+"https://images-1.casa.it/800x600/listing/0/3f/c9/da/849438887.jpg",
+"https://images-1.casa.it/800x600/listing/0/16/82/ae/849438888.jpg",
+"https://images-1.casa.it/800x600/listing/0/84/25/17/849438889.jpg",
+"https://images-1.casa.it/800x600/listing/0/e8/02/00/849438879.jpg",
+"https://images-1.casa.it/800x600/listing/0/b2/87/9b/849438880.jpg"
+],
+"links": [
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/55021138/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+369000
+]
+]
+},
+{
+"id": "c55249290",
+"price": 265000,
+"rooms": 3,
+"beds": null,
+"baths": 1,
+"sqm": 74,
+"floor": 0,
+"level": "ground",
+"floorRaw": "piano terra",
+"lift": null,
+"street": "Via Don Rua",
+"zone": "Colli Albani",
+"lat": 41.874933,
+"lon": 12.529808,
+"walk": 13,
+"side": false,
+"agency": "PM Services Immobiliare",
+"agencies": 1,
+"desc": "Appartamento di circa 75 mq commerciali, silenzioso e con soffitti alti, in posizione strategica  In posizione privilegiata, affacciato su una piazza e a pochi passi dal parco e dalla fermata della me",
+"photos": [
+"https://images-1.casa.it/800x600/listing/0/14/21/18/859470692.jpg",
+"https://images-1.casa.it/800x600/listing/0/12/26/7e/859470709.jpg",
+"https://images-1.casa.it/800x600/listing/0/f4/96/78/859470722.jpg",
+"https://images-1.casa.it/800x600/listing/0/c2/c3/0f/859470942.jpg",
+"https://images-1.casa.it/800x600/listing/0/09/04/22/859470961.jpg",
+"https://images-1.casa.it/800x600/listing/0/1d/ab/ba/859470966.jpg",
+"https://images-1.casa.it/800x600/listing/0/be/3e/48/859471155.jpg",
+"https://images-1.casa.it/800x600/listing/0/21/f1/63/859472362.jpg"
+],
+"links": [
+{
+"site": "Casa.it",
+"url": "https://www.casa.it/immobili/55249290/"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+265000
+]
+]
+},
+{
+"id": "r22691016-91",
+"price": 350000,
+"rooms": 3,
+"beds": 3,
+"baths": 2,
+"sqm": 87,
+"floor": 6,
+"level": "upper",
+"floorRaw": "6",
+"lift": null,
+"street": "Colli Albani",
+"zone": "",
+"lat": 41.8717321,
+"lon": 12.5288253,
+"walk": 16,
+"side": false,
+"agency": "REMAX Place - Roma Via Garigliano",
+"agencies": 1,
+"desc": "Appartamento in vendita a Roma, Colli Albani: 3 locali, 87 m², 2 bagni. Contatta REMAX Place - Roma Via Garigliano su REMAX.",
+"photos": [
+"https://doc9yh1c57ux2.cloudfront.net/properties/1082968/aecbd2e6eef9.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/640x0/properties/1082968/aecbd2e6eef9.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/750x0/properties/1082968/aecbd2e6eef9.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/828x0/properties/1082968/aecbd2e6eef9.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/1080x0/properties/1082968/aecbd2e6eef9.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/1200x0/properties/1082968/aecbd2e6eef9.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/1920x0/properties/1082968/aecbd2e6eef9.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/2048x0/properties/1082968/aecbd2e6eef9.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/fit-in/384x0/properties/1082968/aecbd2e6eef9.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/properties/1082968/f79ebf6a165f.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/properties/1082968/63702771aa6b.jpg",
+"https://doc9yh1c57ux2.cloudfront.net/properties/1082968/621f4bc39e8c.jpg"
+],
+"links": [
+{
+"site": "RE/MAX",
+"url": "https://place.remax.it/vendita-appartamento/roma/appio-latino-colli-albani-22691016-91"
+}
+],
+"notes": [],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+350000
+]
+]
+},
+{
+"id": "s635467631",
+"price": 348000,
+"rooms": 3,
+"beds": null,
+"baths": 1,
+"sqm": 83,
+"floor": 0,
+"level": "ground",
+"floorRaw": "Rialzato",
+"lift": true,
+"street": "Via Caltagirone",
+"zone": "",
+"lat": 41.8875348,
+"lon": 12.5181521,
+"walk": 17,
+"side": true,
+"agency": "Tecnocasa - STUDIO SAN GIOVANNI RE DI ROMA srl",
+"agencies": 1,
+"desc": "3 LOCALI A ROMA. Nel cuore del quartiere San Giovanni Re di Roma, precisamente in Via Caltagirone, proponiamo in vendita un appartamento di circa 85 mq, situato al primo piano rialzato di uno stabile ben tenuto. L'immobile, da ristrutturare, offre un'ottima distribuzione degli spazi interni ed è composto da: * ingresso con ampio disimpegno * cucina abitabile * due ampie camere da letto * bagno * comodo ripostiglio Completa la proprietà un posto auto di pertinenza, situato a circa 600 metri dall'abitazione, facilmente raggiungibile a piedi. La posizione è particolarmente strategica: il quartiere San Giovanni - Re di Roma è tra le zone più richieste della città, ricco di servizi, attività commerciali, scuole, supermercati, ristoranti e aree verdi. Ottimamente collegato grazie alla vicinanza alla Metro A (fermata Re di Roma e San Giovanni), numerose linee autobus e collegamenti rapidi con i",
+"photos": [
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/fe/fed0b406-0d2e-4669-a95a-0487fd7a1d71?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/ef/ef359de9-61ef-4e75-b84f-60805dc8d15a?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/39/398353af-48f4-4add-85c9-a991eb5b8639?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/2b/2b944262-934a-455b-ba06-62f34fea7281?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/88/881332a8-41a2-4c58-b0c6-75484eb85085?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/10/1022b5dc-a8e2-472e-9d04-fe19576cf46e?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/5b/5bee312c-a029-4590-8b45-04d1d01440b7?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/c5/c5757df1-262f-46cb-af0f-441b5e7a3115?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/0e/0e5d4a95-81b2-4416-a53a-38805619705b?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/1d/1db77ced-22d5-4882-96d9-c77f16278e97?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/a9/a93419c3-c32d-4e2a-91ee-5e8ad47d9449?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/1a/1ae47d3f-9bda-484a-8bad-c40e5b432481?rule=gallery-desktop-1x-auto"
+],
+"links": [
+{
+"site": "Subito",
+"url": "https://www.subito.it/appartamenti/3-locali-a-roma-roma-635467631.htm"
+}
+],
+"notes": [
+"renovate"
+],
+"firstSeen": "2026-12-23T16:20:09Z",
+"history": [
+[
+"2026-12-23",
+348000
+]
+]
+}
+]
+}
