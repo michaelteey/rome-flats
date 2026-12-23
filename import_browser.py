@@ -39,7 +39,7 @@ n = lambda s: int(s) if re.fullmatch(r"\d+", s or "") else None
 if len(pages) == 2 and full(pages, lambda p: p[1][0] if 1 in p else 99):
     ids = {i for p in pages.values() for _, x in p.values() for i in x}
     save("immobiliare", [dict(id=i, url=f"https://www.immobiliare.it/annunci/{i}/", price=n(f[1]), rooms=num(f[2]), beds=n(f[3]), baths=num(f[4]), sqm=n(f[5]),
-        floorRaw=f[6], lift=True if f[7] == "1" else None, street=f[8].rstrip(", 0") if f[8].endswith(", 0") else f[8], zone=f[9], lat=float(f[10]), lon=float(f[11]), kind=f[12], agency=f[13], desc=f[14],
+        floorRaw=f[6], lift=True if f[7] == "1" else None, street=f[8][:-3] if f[8].endswith(", 0") else f[8], zone=f[9], lat=float(f[10]), lon=float(f[11]), kind=f[12], agency=f[13], desc=f[14],
         photos=[f"https://pwm.im-cdn.it/image/{p}/l-c.jpg" for p in f[15].split()]) for i, f in irows.items() if i in ids])
 else: print("immobiliare: incomplete, kept the last good read", {k: sorted(v) for k, v in pages.items()})
 if "--first" in sys.argv or (len(cpages) == 2 and full(cpages, lambda p: p.get(1, 99))):

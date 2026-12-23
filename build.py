@@ -4,7 +4,9 @@ from common import *
 load = lambda p, d: json.load(open(p)) if os.path.exists(p) else d
 poly = load("pigneto_side.json", []); old = load("data.json", {"flats": []}); cache = load("walk_cache.json", {})
 now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()); LABEL = {"casa": "Casa.it", "immobiliare": "Immobiliare.it", "tecnocasa": "Tecnocasa", "remax": "RE/MAX", "gabetti": "Gabetti", "subito": "Subito"}
-verdicts = load("verdicts.json", {})   # {advert url: reason}, for adverts whose full text gave them away
+# reviews.json {advert url: {"photo": first photo when checked, "out": reason, "notes": [...]}}: what reading the full advert and looking at its first photo showed.
+# Search results on immobiliare.it / casa.it carry almost no text, so a flat seen only there stays off the page until it has been reviewed.
+reviews = load("reviews.json", {})
 def inside(lat, lon):
     c = False
     for (x1, y1), (x2, y2) in zip(poly, poly[1:]+poly[:1]):
@@ -19,7 +21,6 @@ def reject(r):
     if not r["price"] or r["price"] > PRICE_CAP or (r["rooms"] or 0) < MIN_ROOMS: return "price/rooms"
     if BARE.search(t): return "nuda proprieta"
     if AUCTION.search(t) or re.search("balduina immobiliare", r.get("agency") or "", re.I): return "auction"   # that agency only lists auctions
-    if r["url"] in verdicts: return verdicts[r["url"]]
     if re.search(r"^\W*venduto|venduto\s*!", t, re.I): return "sold"
     if re.search(r"palazzo|vetrina|negozio|locale commerciale", (r.get("kind") or "")+" "+r["desc"][:60], re.I): return "not a home"
     if re.search("pigneto", r.get("zone") or "", re.I) or inside(r["lat"], r["lon"]): return "pigneto side"
@@ -55,16 +56,25 @@ for i in range(0, len(need), 60):
         cache.update({k: round(v[0]/60) for k, v in zip(part, d) if v[0] is not None})
     except Exception as e: print("walk times unavailable, estimating:", e)
 prev = {s["url"]: f for f in old["flats"] for s in f["links"]}
-flats, far = [], 0
+flats, far, todo = [], 0, []
+def out(k): why[k] = why.get(k, 0)+1
 for g in groups:
+    seen = [reviews[x["url"]] for x in g if x["url"] in reviews]
+    gone = next((v["out"] for v in seen if v.get("out")), None)
+    if gone: out(gone); continue
+    if any(x.get("beds") for x in g) and max(x.get("beds") or 0 for x in g) < 2: out("one bedroom"); continue
     lat, lon = pt(g); walk = cache.get(key(lat, lon)) or round(dist(STATION, (lat, lon))*1.3/75)
     if walk > 20: far += 1; continue
+    if g[0]["src"] in ("immobiliare", "casa"):
+        v = reviews.get(g[0]["url"]); photo = (g[0]["photos"] or [""])[0]
+        if v is None or v.get("photo") != photo: todo.append(dict(url=g[0]["url"], photo=photo, price=g[0]["price"], street=g[0]["street"], again=v is not None))
+        if not seen and all(x["src"] in ("immobiliare", "casa") for x in g): continue
     first = lambda k: next((x[k] for x in g if x.get(k) not in (None, "")), None)
     txt = " ".join(x["desc"] for x in g); lv = next((x for x in g if x["level"] != "unknown"), g[0]); price = min(x["price"] for x in g); sqm = first("sqm")
     beds = [x["beds"] for x in g if x.get("beds")]; o = next((prev[x["url"]] for x in g if x["url"] in prev), {})
     notes = [k for k, rx in dict(occupied=r"(?:risulta|attualmente|immobile|appartamento) (?:è )?(?:occupat|affittat|locat)|occupato senza|con inquilin|già locat", investment=r"uso investimento|ottima rendita|a reddito", renovate=r"da ristrutturare", notHome=r"\bC/?[123]\b|laboratorio|uso ufficio").items() if re.search(rx, txt, re.I)]
     if sqm and price/sqm < 3000: notes.append("cheap")
-    if beds and max(beds) < 2: notes.append("oneBed")
+    notes = sorted(set(notes) | {n for v in seen for n in v.get("notes", [])})
     links = {}
     for x in g: links.setdefault(LABEL[x["src"]], x["url"])
     hist = o.get("history") or [[now[:10], price]]
@@ -76,5 +86,5 @@ for g in groups:
 json.dump(cache, open("walk_cache.json", "w"), indent=0, sort_keys=True)
 json.dump(dict(updated=max(reads.values()), started=old.get("started", now), reads=reads, flats=flats), open("data.json", "w"), ensure_ascii=False, indent=0)
 print(f"{len(rows)} adverts -> {len(flats)} flats; left out: {why}, over 20 min walk: {far}")
-todo = [f["links"][0]["url"] for f in flats if "cheap" in f["notes"] and f["links"][0]["site"] == "Immobiliare.it" and f["links"][0]["url"] not in load("checked.json", [])]
-print("unusually cheap, full advert not read yet:", *todo or ["none"])
+json.dump(todo, open("todo.json", "w"), ensure_ascii=False, indent=0)
+print(f"{len(todo)} to review (todo.json)", *[t["url"] for t in todo])
