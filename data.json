@@ -1,13 +1,13 @@
 {
-"updated": "2026-12-23T21:56:32Z",
+"updated": "2026-12-24T12:27:36Z",
 "started": "2026-12-23T16:20:09Z",
 "reads": {
 "Casa.it": "2026-12-23T16:19:50Z",
-"Gabetti": "2026-12-23T21:56:32Z",
+"Gabetti": "2026-12-24T12:27:36Z",
 "Immobiliare.it": "2026-12-23T16:19:50Z",
-"RE/MAX": "2026-12-23T21:56:19Z",
-"Subito": "2026-12-23T21:56:16Z",
-"Tecnocasa": "2026-12-23T21:56:28Z"
+"RE/MAX": "2026-12-24T12:27:23Z",
+"Subito": "2026-12-24T12:27:16Z",
+"Tecnocasa": "2026-12-24T12:27:29Z"
 },
 "flats": [
 {
@@ -769,8 +769,8 @@
 "walk": 2,
 "side": true,
 "agency": "Affiliato Tecnocasa: PONTE LUNGO MEDIAZIONI SRL",
-"agencies": 3,
-"desc": "VIA PORTOGRUARO (Ponte Lungo) In via Portogruaro, proponiamo la vendita di un appartamento 86 mq, situato al quarto piano di un edificio in tinta degli anni '50 dotato di ascensore, di totali nove piani. L'immobile, al suo interno, è composto da: ingresso, corridoio, soggiorno, due camere da letto, cucina abitabile, bagno, ripostiglio e un balconcino. L'appartamento è dotato di aria condizionata e di infissi doppio vetro in pvc/legno. La posizione è strategica, con servizi e trasporti pubblici facilmente accessibili, rendendo questa soluzione abitativa adatta a chi desidera vivere in una zona ben collegata e ricca di comodità.",
+"agencies": 4,
+"desc": "3 LOCALI A ROMA. VIA PORTOGRUARO (Ponte Lungo) In via Portogruaro, proponiamo la vendita di un appartamento 86 mq, situato al quarto piano di un edificio in tinta degli anni '50 dotato di ascensore, di totali nove piani. L'immobile, al suo interno, è composto da: ingresso, corridoio, soggiorno, due camere da letto, cucina abitabile, bagno, ripostiglio e un balconcino. L'appartamento è dotato di aria condizionata e di infissi doppio vetro in pvc/legno. La posizione è strategica, con servizi e trasporti pubblici facilmente accessibili, rendendo questa soluzione abitativa adatta a chi desidera vivere in una zona ben collegata e ricca di comodità.",
 "photos": [
 "https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61275501/images/66506979/detail.jpeg",
 "https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61275501/images/66506930/detail.jpeg",
@@ -797,6 +797,10 @@
 {
 "site": "Casa.it",
 "url": "https://www.casa.it/immobili/54840280/"
+},
+{
+"site": "Subito",
+"url": "https://www.subito.it/appartamenti/3-locali-a-roma-roma-672930522.htm"
 }
 ],
 "notes": [],
@@ -1276,7 +1280,7 @@
 "walk": 14,
 "side": false,
 "agency": "Affiliato Tecnorete: IMMOBILIARE APPIO LATINO SRL",
-"agencies": 3,
+"agencies": 4,
 "desc": "Nel cuore dell'Appio Latino, in Via Raffaele De Cesare , proponiamo in vendita un trilocale situato al secondo piano di una palazzina senza ascensore degli anni '40, in una delle strade più centrali e servite del quartiere. L'appartamento si distingue per una distribuzione degli ambienti funzionale e per una piacevole luminosità naturale, caratteristiche che lo rendono una soluzione interessante sia per chi è alla ricerca di una nuova casa, sia per chi desidera effettuare un investimento immobiliare. L'ingresso introduce alla prima parte dell'abitazione, dove troviamo due camere, per poi proseguire attraverso un comodo disimpegno che conduce alla cucina e alla terza camera. Completa la proprietà un bagno finestrato. La disposizione interna offre una netta distinzione tra gli ambienti e permette di organizzare gli spazi in modo pratico, adattandoli alle diverse esigenze abitative. L'immob",
 "photos": [
 "https://cdn-media.medialabtc.it/it/agencies/rm1va/estates/61299730/images/67193041/detail.jpeg",
@@ -1304,6 +1308,10 @@
 {
 "site": "Casa.it",
 "url": "https://www.casa.it/immobili/55211581/"
+},
+{
+"site": "Subito",
+"url": "https://www.subito.it/appartamenti/3-locali-a-roma-roma-672982483.htm"
 }
 ],
 "notes": [
@@ -1516,7 +1524,7 @@
 },
 {
 "site": "Subito",
-"url": "https://www.subito.it/appartamenti/4-locali-a-roma-roma-671586599.htm"
+"url": "https://www.subito.it/appartamenti/4-locali-a-roma-roma-672964804.htm"
 }
 ],
 "notes": [],
