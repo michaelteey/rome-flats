@@ -1,5 +1,5 @@
 {
-"readAt": "2026-12-24T12:27:16Z",
+"readAt": "2026-12-24T19:31:47Z",
 "rows": [
 {
 "id": "672967654",
@@ -118,6 +118,36 @@
 "https://images.sbito.it/api/v1/sbt-ads-images-pro/images/1d/1db77ced-22d5-4882-96d9-c77f16278e97?rule=gallery-desktop-1x-auto",
 "https://images.sbito.it/api/v1/sbt-ads-images-pro/images/a9/a93419c3-c32d-4e2a-91ee-5e8ad47d9449?rule=gallery-desktop-1x-auto",
 "https://images.sbito.it/api/v1/sbt-ads-images-pro/images/1a/1ae47d3f-9bda-484a-8bad-c40e5b432481?rule=gallery-desktop-1x-auto"
+],
+"approx": true
+},
+{
+"id": "673004350",
+"url": "https://www.subito.it/appartamenti/3-locali-a-roma-roma-673004350.htm",
+"price": 289000,
+"rooms": 3,
+"baths": 2,
+"sqm": 117,
+"floorRaw": "3",
+"lift": true,
+"street": "Via Genzano",
+"lat": 41.8707427,
+"lon": 12.5306344,
+"agency": "",
+"desc": "3 LOCALI A ROMA. Via Genzano, Galleria Belli - Proponiamo in vendita la Nuda Proprietà (età degli usufruttuari 78 e 82 anni) di un ampio Trilocale di 117 mq catastali situato al terzo piano in uno stabile signorile dei primi anni '60 di otto piani in cortina con servizio di portineria attivo per mezza giornata dal lunedì al venerdì, ascensore, videocitofono e connessione in fibra ottica. L'immobile si apre su un ampio ingresso, perfetto per accogliere ospiti o creare una zona guardaroba. Subito sulla destra si accede al soggiorno, con accesso diretto al primo balcone terrazzino, ideale per ospitare un tavolo da quattro persone. Di fronte all'ingresso, una porta scorrevole separa la zona giorno dalla zona notte e servizi, garantendo privacy e funzionalità. Si accede quindi a un corridoio ampio e sfruttabile, arricchito da numerosi armadi a muro su tutta la lunghezza, perfetti per chi cerca spazi contenitivi ben integrati. Alla destra del corridoio, in posizione speculare al soggiorno, si trova una prima camera che ha accesso allo stesso balcone del soggiorno. Sul lato sinistro del corridoio si sviluppa il resto dell'appartamento, composto da una cucina abitabile con accesso a un secondo balcone terrazzino, una cameretta (di circa 5 mq ) con bagnetto di servizio finestrato, riservata e ideale come stanza per ospiti o studio, un bagno padronale finestrato ed una terza camera ampia e silenziosa, perfetta per chi desidera una zona notte comoda e riservata. Situato nel cuore del quartiere Colli Albani, a pochi passi dalla relativa fermata della Metro A, l'immobile gode di una posizione privilegiata che permette di spostarsi con estrema facilità in tutta la città e nell'hinterland delle aree a sud e ad est di Roma. Si colloca inoltre, a breve distanza dalla Stazione Ferroviaria di Roma Tuscolana, ideale per i pendolari e per collegamenti verso il centro città, le stazioni ferroviarie di Roma Termini e Tiburtina, l'aeroporto di Fiumicino ed il porto di Civitavecchia. Vicinissimo a sc",
+"photos": [
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/e6/e608126d-1434-4486-8ffa-bf6341c8aa74?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/b9/b9fbde9a-7774-4003-bbf7-5f5edb63386d?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/00/0095f684-325d-465e-9cfa-cd561f4e7591?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/c3/c32d8ae3-310f-4704-a6a9-756fe57d43a1?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/7a/7a5d88ce-f9ea-4ea3-9105-d37bbe13a00a?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/5a/5a57f3a4-fa09-4bf1-ac74-1ec7a83bdb97?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/10/1062206c-e18c-4bdb-8613-7bb6ce980c23?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/d1/d16263ca-f2a0-4338-bbad-78359bb3fb23?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/b3/b344b93d-416d-4bf1-b9c3-d53c30bf537f?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/7f/7fd6df23-fb07-43de-86a8-65792b54e3b1?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/0e/0eae70fd-1e3f-42ef-895c-8d60b9884339?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/19/195dc086-583e-4404-a00d-427d191e24d2?rule=gallery-desktop-1x-auto"
 ],
 "approx": true
 },
