@@ -1,13 +1,13 @@
 {
-"updated": "2026-12-24T19:32:05Z",
+"updated": "2026-12-25T12:13:16Z",
 "started": "2026-12-23T16:20:09Z",
 "reads": {
 "Casa.it": "2026-12-23T16:19:50Z",
-"Gabetti": "2026-12-24T19:32:05Z",
+"Gabetti": "2026-12-25T12:12:53Z",
 "Immobiliare.it": "2026-12-23T16:19:50Z",
-"RE/MAX": "2026-12-24T19:31:52Z",
-"Subito": "2026-12-24T19:31:47Z",
-"Tecnocasa": "2026-12-24T19:31:58Z"
+"RE/MAX": "2026-12-25T12:12:43Z",
+"Subito": "2026-12-25T12:12:39Z",
+"Tecnocasa": "2026-12-25T12:13:16Z"
 },
 "flats": [
 {
@@ -986,8 +986,8 @@
 "walk": 3,
 "side": true,
 "agency": "Affiliato Tecnocasa: PONTE LUNGO MEDIAZIONI SRL",
-"agencies": 3,
-"desc": "VIA TUSCOLANA (Ponte Lungo) A due passi dalla fermata metro A 'Ponte Lungo' e dalla stazione Tuscolana, proponiamo in via Tuscolana la vendita di un trilocale totalmente ristrutturato, posto al secondo piano di uno stabile in tinta di totale dieci piani. L'immobile internamente è composto da: open space con cucina a vista, due camere da letto matrimoniali e doppi servizi di cui uno interno ad una camera. L'appartamento è attualmente locato fino al 31 MArzo 2029, con una rendita annua di 12.000,00 €.",
+"agencies": 4,
+"desc": "3 LOCALI A ROMA. VIA TUSCOLANA (Ponte Lungo) A due passi dalla fermata metro A 'Ponte Lungo' e dalla stazione Tuscolana, proponiamo in via Tuscolana la vendita di un trilocale totalmente ristrutturato, posto al secondo piano di uno stabile in tinta di totale dieci piani. L'immobile internamente è composto da: open space con cucina a vista, due camere da letto matrimoniali e doppi servizi di cui uno interno ad una camera. L'appartamento è attualmente locato fino al 31 MArzo 2029, con una rendita annua di 12.000,00 €.",
 "photos": [
 "https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61277063/images/66767715/detail.jpeg",
 "https://cdn-media.medialabtc.it/it/agencies/rmckf/estates/61277063/images/66767713/detail.jpeg",
@@ -1014,6 +1014,10 @@
 {
 "site": "Casa.it",
 "url": "https://www.casa.it/immobili/54983508/"
+},
+{
+"site": "Subito",
+"url": "https://www.subito.it/appartamenti/3-locali-a-roma-roma-673046291.htm"
 }
 ],
 "notes": [
