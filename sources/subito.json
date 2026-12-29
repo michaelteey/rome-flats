@@ -1,5 +1,5 @@
 {
-"readAt": "2026-12-29T01:05:39Z",
+"readAt": "2026-12-29T13:30:35Z",
 "rows": [
 {
 "id": "673049527",
@@ -58,6 +58,36 @@
 "https://images.sbito.it/api/v1/sbt-ads-images-pro/images/d7/d73ff4eb-a0a6-4d67-86be-5e4f897a1482?rule=gallery-desktop-1x-auto",
 "https://images.sbito.it/api/v1/sbt-ads-images-pro/images/c0/c03e987f-4192-4a22-9cce-461a1d24d768?rule=gallery-desktop-1x-auto",
 "https://images.sbito.it/api/v1/sbt-ads-images-pro/images/a7/a7ef1047-c0c8-43b2-bad5-c87e921707e7?rule=gallery-desktop-1x-auto"
+],
+"approx": true
+},
+{
+"id": "672952628",
+"url": "https://www.subito.it/appartamenti/4-locali-a-roma-roma-672952628.htm",
+"price": 379000,
+"rooms": 4,
+"baths": 2,
+"sqm": 130,
+"floorRaw": null,
+"lift": true,
+"street": "Via Numida",
+"lat": 41.8794238,
+"lon": 12.5011359,
+"agency": "",
+"desc": "4 LOCALI A ROMA. Via Numida- ad Mura Aureliane, proponiamo in vendita una nuda proprietà (usufruttari di 78 e 79 anni) di un appartamento di 130 mq situato al piano terra in uno stabile con servizio di portineria. L'appartamento si presenta in ottimo stato interno è composto da: ampio ingresso, soggiorno, cucina, due camere, cameretta e doppio servizi. La posizione è particolarmente comoda grazie alla presenza di numerose attività commerciali, servizi di prima necessità e mezzi pubblici. La vicinanza alla fermata Porta Metronia della Metro C e alla fermata San Giovanni della Metro A consente di raggiungere agevolmente diverse zone della città. A pochi minuti di passeggiata si raggiungo le suggestive Terme di Caracalla, attraversando Porta Metronia e proseguendo lungo Via Celimontana, è possibile raggiungere il Colosseo, ai Fori Imperiali e ad alcuni dei più straordinari luoghi d'interesse storico e culturale della capitale. La posizione e la vicinanza ai principali punti d'interesse della Capitale rendono questo immobile un'interessante opportunità per chi desidera investire nel mercato immobiliare romano, in una zona ricca di storia e ben collegata con il resto della città.",
+"photos": [
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/5f/5fa33055-8f04-4513-b5e5-9fcd8f15bf8b?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/71/715cceb3-b293-4cc8-9cc8-4e596153ecb7?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/cf/cf9641cf-99ef-4487-9812-71f0059784d7?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/b7/b7f663d9-127f-4164-b9bf-a2cdaf578d33?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/ee/ee10656b-8469-47fe-a2cf-5a74ede29f46?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/96/96fe5c18-7b55-470f-a5f8-d321cb6a5f7e?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/85/856ff1fc-6204-48fb-9c1c-a769fe97377c?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/d2/d2ffb3d9-d0bc-4f7f-9676-db228764b586?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/d7/d7aa0557-922f-4001-ba4c-de1750f6779b?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/7a/7aaafae5-60e7-4429-bcb6-69960f379659?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/89/895bcc23-ee86-4362-8983-c9de184d063b?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/01/01a71207-a679-46dc-a868-c4bbe9e1f5f0?rule=gallery-desktop-1x-auto"
 ],
 "approx": true
 },
@@ -300,36 +330,6 @@
 "https://images.sbito.it/api/v1/sbt-ads-images-pro/images/b1/b1435871-5bf8-48d1-951e-f1f4e18993ab?rule=gallery-desktop-1x-auto"
 ],
 "approx": false
-},
-{
-"id": "672982483",
-"url": "https://www.subito.it/appartamenti/3-locali-a-roma-roma-672982483.htm",
-"price": 365000,
-"rooms": 3,
-"baths": 1,
-"sqm": 77,
-"floorRaw": "2",
-"lift": null,
-"street": "Via Raffaele De",
-"lat": 41.8723711036,
-"lon": 12.5215543991,
-"agency": "Tecnorete - IMMOBILIARE APPIO LATINO srl",
-"desc": "3 LOCALI A ROMA. Nel cuore dell'Appio Latino, in Via Raffaele De Cesare, proponiamo in vendita un trilocale situato al secondo piano di una palazzina senza ascensore degli anni '40, in una delle strade più centrali e servite del quartiere. L'appartamento si distingue per una distribuzione degli ambienti funzionale e per una piacevole luminosità naturale, caratteristiche che lo rendono una soluzione interessante sia per chi è alla ricerca di una nuova casa, sia per chi desidera effettuare un investimento immobiliare. L'ingresso introduce alla prima parte dell'abitazione, dove troviamo due camere, per poi proseguire attraverso un comodo disimpegno che conduce alla cucina e alla terza camera. Completa la proprietà un bagno finestrato. La disposizione interna offre una netta distinzione tra gli ambienti e permette di organizzare gli spazi in modo pratico, adattandoli alle diverse esigenze abitative. L'immobile si presenta in buono stato manutentivo ma offre la possibilità di apportare eventuali migliorie e personalizzazioni per valorizzare ulteriormente ogni ambiente. Un aspetto da considerare è anche la versatilità della soluzione: la presenza di tre camere e la distribuzione degli spazi permettono di immaginare diverse modalità di utilizzo, rendendola adatta tanto a chi desidera viverci stabilmente quanto a chi cerca una proprietà da mettere a reddito. La posizione rappresenta un ulteriore punto di forza. Via Raffaele De Cesare è una delle strade più centrali dell'Appio Latino, inserita in un contesto ricco di attività commerciali e servizi di ogni genere, tra cui scuole, farmacie e negozi, facilmente raggiungibili. Una collocazione particolarmente apprezzata da chi desidera avere tutto a portata di mano e vivere in un quartiere consolidato e ben collegato. L'immobile è attualmente locato con contratto transitorio in scadenza ad agosto 2027, un elemento da valutare in particolare per chi sta considerando l'acquisto a scopo investimento, ma anche da tenere presente per chi deside",
-"photos": [
-"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/da/da13d377-91a6-4650-9376-270cc84b3987?rule=gallery-desktop-1x-auto",
-"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/7b/7bbb8f1c-1739-4814-8c8a-ab7327187094?rule=gallery-desktop-1x-auto",
-"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/0d/0d69e516-699c-421f-9ddc-e56e4917f952?rule=gallery-desktop-1x-auto",
-"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/65/65baa0c9-835e-497e-8f5c-dafcaffea249?rule=gallery-desktop-1x-auto",
-"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/79/79e679df-94fd-41d1-abcb-e6bce78f76c3?rule=gallery-desktop-1x-auto",
-"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/a6/a6fed34c-cc00-4f47-9d1f-c133bd24185c?rule=gallery-desktop-1x-auto",
-"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/39/39124a4e-643a-475e-8412-d6275d83fb09?rule=gallery-desktop-1x-auto",
-"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/04/04f814b2-0f24-4cb7-b427-37263461b467?rule=gallery-desktop-1x-auto",
-"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/1b/1bbc7b14-a21f-487a-9745-4577776d1176?rule=gallery-desktop-1x-auto",
-"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/78/784d561d-8eb9-4a07-911a-2ed74f027880?rule=gallery-desktop-1x-auto",
-"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/d9/d9b29125-2de1-42ff-b69f-60e7fa00689c?rule=gallery-desktop-1x-auto",
-"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/cf/cf92194c-bd6f-4b53-894c-39fd84b27fe4?rule=gallery-desktop-1x-auto"
-],
-"approx": true
 },
 {
 "id": "669427558",

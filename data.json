@@ -1,13 +1,13 @@
 {
-"updated": "2026-12-29T01:05:58Z",
+"updated": "2026-12-29T13:30:51Z",
 "started": "2026-12-23T16:20:09Z",
 "reads": {
 "Casa.it": "2026-12-23T16:19:50Z",
-"Gabetti": "2026-12-29T01:05:58Z",
+"Gabetti": "2026-12-29T13:30:51Z",
 "Immobiliare.it": "2026-12-23T16:19:50Z",
-"RE/MAX": "2026-12-29T01:05:41Z",
-"Subito": "2026-12-29T01:05:39Z",
-"Tecnocasa": "2026-12-29T01:05:48Z"
+"RE/MAX": "2026-12-29T13:30:38Z",
+"Subito": "2026-12-29T13:30:35Z",
+"Tecnocasa": "2026-12-29T13:30:45Z"
 },
 "flats": [
 {
@@ -1284,7 +1284,7 @@
 "walk": 14,
 "side": false,
 "agency": "Affiliato Tecnorete: IMMOBILIARE APPIO LATINO SRL",
-"agencies": 4,
+"agencies": 3,
 "desc": "Nel cuore dell'Appio Latino, in Via Raffaele De Cesare , proponiamo in vendita un trilocale situato al secondo piano di una palazzina senza ascensore degli anni '40, in una delle strade più centrali e servite del quartiere. L'appartamento si distingue per una distribuzione degli ambienti funzionale e per una piacevole luminosità naturale, caratteristiche che lo rendono una soluzione interessante sia per chi è alla ricerca di una nuova casa, sia per chi desidera effettuare un investimento immobiliare. L'ingresso introduce alla prima parte dell'abitazione, dove troviamo due camere, per poi proseguire attraverso un comodo disimpegno che conduce alla cucina e alla terza camera. Completa la proprietà un bagno finestrato. La disposizione interna offre una netta distinzione tra gli ambienti e permette di organizzare gli spazi in modo pratico, adattandoli alle diverse esigenze abitative. L'immob",
 "photos": [
 "https://cdn-media.medialabtc.it/it/agencies/rm1va/estates/61299730/images/67193041/detail.jpeg",
@@ -1312,10 +1312,6 @@
 {
 "site": "Casa.it",
 "url": "https://www.casa.it/immobili/55211581/"
-},
-{
-"site": "Subito",
-"url": "https://www.subito.it/appartamenti/3-locali-a-roma-roma-672982483.htm"
 }
 ],
 "notes": [
