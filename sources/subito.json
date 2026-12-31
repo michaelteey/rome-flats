@@ -1,5 +1,5 @@
 {
-"readAt": "2026-12-30T21:57:56Z",
+"readAt": "2026-12-31T13:05:51Z",
 "rows": [
 {
 "id": "673049527",
@@ -88,6 +88,36 @@
 "https://images.sbito.it/api/v1/sbt-ads-images-pro/images/7a/7aaafae5-60e7-4429-bcb6-69960f379659?rule=gallery-desktop-1x-auto",
 "https://images.sbito.it/api/v1/sbt-ads-images-pro/images/89/895bcc23-ee86-4362-8983-c9de184d063b?rule=gallery-desktop-1x-auto",
 "https://images.sbito.it/api/v1/sbt-ads-images-pro/images/01/01a71207-a679-46dc-a868-c4bbe9e1f5f0?rule=gallery-desktop-1x-auto"
+],
+"approx": true
+},
+{
+"id": "672938300",
+"url": "https://www.subito.it/appartamenti/3-locali-a-roma-roma-672938300.htm",
+"price": 189000,
+"rooms": 3,
+"baths": 1,
+"sqm": 65,
+"floorRaw": null,
+"lift": true,
+"street": "Via Raimondo Montecuccoli",
+"lat": 41.8928115,
+"lon": 12.5270221,
+"agency": "TECNOCASA - STUDIO PRENESTINO 1  SRL",
+"desc": "3 LOCALI A ROMA. Via Raimondo Montecuccoli - Il Pigneto è considerato uno dei cuori creativi di Roma Est con caffè letterari, locali alternativi, murales e una forte identità culturale. In questo contesto si inserisce via Raimondo Montecuccoli, una strada residenziale e tranquilla, resa celebre da una delle scene simbolo di Roma Città Aperta di Roberto Rossellini. Proponiamo in vendita un trilocale di 65 mq, situato al piano seminterrato di un elegante stabile degli anni Trenta, caratterizzato da un ampio e curato giardino condominiale e dal servizio di portineria. L'immobile è composto da: ingresso, disimpegno, soggiorno, due camere, cucina e bagno. La doppia esposizione Est-Ovest, con affacci sul giardino condominiale e su via Raimondo Montecuccoli, garantiscono una buona illuminazione. L'appartamento è dotato di riscaldamento autonomo, porta blindata, Gli interni, da ristrutturare, offrono la possibilità di personalizzare gli spazi e le finiture secondo le proprie esigenze. La zona in cui si trova l'immobile è a brevissima distanza dai principali servizi come scuole, supermercati, farmacie, aree verdi e palestre, tutti facilmente raggiungibili a piedi. A pochi passi da numerosi mezzi come la fermata Piazzale Prenestino del tram 19 collegata all'Università la Sapienza, le fermate 5 e 14 che arrivano a Termini, la Metro C Pigneto collegata con il Colosseo e San Giovanni e le fermate dell'autobus come l'81 che raggiungono il centro città. La distribuzione degli ambienti, il contesto residenziale e la posizione rendono l'immobile un'interessante soluzione sia come abitazione principale sia come investimento per la locazione a studenti e lavoratori. Libero e disponibile da subito.",
+"photos": [
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/1c/1cf2dd98-f04f-4587-8189-c54541f4397a?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/68/6850a107-eb4e-41d0-b3ee-92af7134276e?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/33/33aa05fe-d471-4afd-9e54-393e6ee63c3a?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/8a/8a664d7e-1051-42b9-9482-cbc221f6f4c6?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/cf/cf51d466-814c-4ec5-8027-90f68c463b42?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/4e/4ea98902-f88f-4aa6-9bc7-9126f3f0908e?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/d4/d4b07565-43d0-424c-9571-fb0335a42f07?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/e1/e1c89655-4558-4127-a445-48219af08fcc?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/be/be70981f-262c-4914-8cdb-d4c258b7ef84?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/ab/abd2776f-d876-4a1b-98e5-e0bdd7143a17?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/1a/1a1171c0-1024-48e2-92e9-289f6c6ff23a?rule=gallery-desktop-1x-auto",
+"https://images.sbito.it/api/v1/sbt-ads-images-pro/images/6d/6d58e79d-6ccd-47ce-8e18-4997078015b4?rule=gallery-desktop-1x-auto"
 ],
 "approx": true
 },
