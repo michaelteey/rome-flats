@@ -1,13 +1,13 @@
 {
-"updated": "2026-12-31T20:33:43Z",
+"updated": "2027-01-01T13:39:37Z",
 "started": "2026-12-23T16:20:09Z",
 "reads": {
 "Casa.it": "2026-12-23T16:19:50Z",
-"Gabetti": "2026-12-31T20:32:33Z",
+"Gabetti": "2027-01-01T13:39:17Z",
 "Immobiliare.it": "2026-12-23T16:19:50Z",
-"RE/MAX": "2026-12-31T20:32:19Z",
-"Subito": "2026-12-31T20:32:14Z",
-"Tecnocasa": "2026-12-31T20:33:43Z"
+"RE/MAX": "2027-01-01T13:39:02Z",
+"Subito": "2027-01-01T13:38:58Z",
+"Tecnocasa": "2027-01-01T13:39:37Z"
 },
 "flats": [
 {
@@ -446,30 +446,22 @@
 "walk": 17,
 "side": false,
 "agency": "Remax Place",
-"agencies": 2,
-"desc": "Appartamento in vendita a Roma, Colli Albani: 3 locali, 90 m², 1 bagno. Contatta REMAX Place - Roma Via Garigliano su REMAX.",
+"agencies": 1,
+"desc": "SPAZIOSO TRILOCALE DA RISTRUTTURARE",
 "photos": [
-"https://doc9yh1c57ux2.cloudfront.net/properties/1082930/91a198850621.jpg",
-"https://doc9yh1c57ux2.cloudfront.net/fit-in/640x0/properties/1082930/91a198850621.jpg",
-"https://doc9yh1c57ux2.cloudfront.net/fit-in/750x0/properties/1082930/91a198850621.jpg",
-"https://doc9yh1c57ux2.cloudfront.net/fit-in/828x0/properties/1082930/91a198850621.jpg",
-"https://doc9yh1c57ux2.cloudfront.net/fit-in/1080x0/properties/1082930/91a198850621.jpg",
-"https://doc9yh1c57ux2.cloudfront.net/fit-in/1200x0/properties/1082930/91a198850621.jpg",
-"https://doc9yh1c57ux2.cloudfront.net/fit-in/1920x0/properties/1082930/91a198850621.jpg",
-"https://doc9yh1c57ux2.cloudfront.net/fit-in/2048x0/properties/1082930/91a198850621.jpg",
-"https://doc9yh1c57ux2.cloudfront.net/fit-in/384x0/properties/1082930/91a198850621.jpg",
-"https://doc9yh1c57ux2.cloudfront.net/properties/1082930/79d133078b0a.jpg",
-"https://doc9yh1c57ux2.cloudfront.net/properties/1082930/64082e4a7c94.jpg",
-"https://doc9yh1c57ux2.cloudfront.net/properties/1082930/7e449fc79c0e.jpg"
+"https://pwm.im-cdn.it/image/1947718306/l-c.jpg",
+"https://pwm.im-cdn.it/image/1947719730/l-c.jpg",
+"https://pwm.im-cdn.it/image/1947719914/l-c.jpg",
+"https://pwm.im-cdn.it/image/1947720062/l-c.jpg",
+"https://pwm.im-cdn.it/image/1947720262/l-c.jpg",
+"https://pwm.im-cdn.it/image/1947720440/l-c.jpg",
+"https://pwm.im-cdn.it/image/1947720660/l-c.jpg",
+"https://pwm.im-cdn.it/image/1947720778/l-c.jpg"
 ],
 "links": [
 {
 "site": "Immobiliare.it",
 "url": "https://www.immobiliare.it/annunci/130022508/"
-},
-{
-"site": "RE/MAX",
-"url": "https://place.remax.it/vendita-appartamento/roma/appio-latino-colli-albani-22691016-90"
 }
 ],
 "notes": [
@@ -1850,55 +1842,6 @@
 [
 "2026-12-23",
 369000
-]
-]
-},
-{
-"id": "r22691016-91",
-"price": 350000,
-"rooms": 3,
-"beds": 3,
-"baths": 2,
-"sqm": 87,
-"floor": 6,
-"level": "upper",
-"floorRaw": "6",
-"lift": null,
-"street": "Colli Albani",
-"zone": "",
-"lat": 41.8717321,
-"lon": 12.5288253,
-"walk": 16,
-"side": false,
-"agency": "REMAX Place - Roma Via Garigliano",
-"agencies": 1,
-"desc": "Appartamento in vendita a Roma, Colli Albani: 3 locali, 87 m², 2 bagni. Contatta REMAX Place - Roma Via Garigliano su REMAX.",
-"photos": [
-"https://doc9yh1c57ux2.cloudfront.net/properties/1082968/aecbd2e6eef9.jpg",
-"https://doc9yh1c57ux2.cloudfront.net/fit-in/640x0/properties/1082968/aecbd2e6eef9.jpg",
-"https://doc9yh1c57ux2.cloudfront.net/fit-in/750x0/properties/1082968/aecbd2e6eef9.jpg",
-"https://doc9yh1c57ux2.cloudfront.net/fit-in/828x0/properties/1082968/aecbd2e6eef9.jpg",
-"https://doc9yh1c57ux2.cloudfront.net/fit-in/1080x0/properties/1082968/aecbd2e6eef9.jpg",
-"https://doc9yh1c57ux2.cloudfront.net/fit-in/1200x0/properties/1082968/aecbd2e6eef9.jpg",
-"https://doc9yh1c57ux2.cloudfront.net/fit-in/1920x0/properties/1082968/aecbd2e6eef9.jpg",
-"https://doc9yh1c57ux2.cloudfront.net/fit-in/2048x0/properties/1082968/aecbd2e6eef9.jpg",
-"https://doc9yh1c57ux2.cloudfront.net/fit-in/384x0/properties/1082968/aecbd2e6eef9.jpg",
-"https://doc9yh1c57ux2.cloudfront.net/properties/1082968/f79ebf6a165f.jpg",
-"https://doc9yh1c57ux2.cloudfront.net/properties/1082968/63702771aa6b.jpg",
-"https://doc9yh1c57ux2.cloudfront.net/properties/1082968/621f4bc39e8c.jpg"
-],
-"links": [
-{
-"site": "RE/MAX",
-"url": "https://place.remax.it/vendita-appartamento/roma/appio-latino-colli-albani-22691016-91"
-}
-],
-"notes": [],
-"firstSeen": "2026-12-23T16:20:09Z",
-"history": [
-[
-"2026-12-23",
-350000
 ]
 ]
 },
